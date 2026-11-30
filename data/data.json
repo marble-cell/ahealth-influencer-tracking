@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30 10:26",
+ "as_of": "2026-11-30 15:27",
  "influencers": [
   {
    "name": "고잉메리미",
@@ -100,9 +100,9 @@
    "campaign": "전환 캠페인",
    "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
    "posted_at": "2026-11-29 20:30",
-   "views": 40318,
-   "likes": 339,
-   "comments": 86,
+   "views": 43314,
+   "likes": 370,
+   "comments": 88,
    "shares": 0,
    "saves": 0
   },
@@ -1955,6 +1955,12 @@
    "at": "2026-11-30 08:35",
    "os": "안드로이드",
    "via": "code"
+  },
+  {
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-30 11:56",
+   "os": "안드로이드",
+   "via": "code"
   }
  ],
  "kr_paid": {
@@ -1995,16 +2001,16 @@
    ]
   ]
  },
- "mongo_as_of": "2026-11-30 10:26",
+ "mongo_as_of": "2026-11-30 15:27",
  "mixpanel": {
-  "as_of": "2026-11-30 10:26",
+  "as_of": "2026-11-30 15:27",
   "source": "invite-regist-complete 순 사용자, invite_code 별, 11/15~",
   "by_code": {
    "GOINGM": 16,
    "YEOJUN": 63,
    "YEONJO": 166,
    "MIYEON": 13,
-   "NADOSD": 15
+   "NADOSD": 16
   }
  }
 }
