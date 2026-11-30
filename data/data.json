@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-27 10:26",
+ "as_of": "2026-11-30 09:15",
  "influencers": [
   {
    "name": "고잉메리미",
@@ -93,11 +93,18 @@
    "link": "https://ahealth.onelink.me/0mmS/nadosd",
    "user_id": "6af5867e963745c0cc1cd23a",
    "upload": "2026-11-29",
-   "uploaded": false,
+   "uploaded": true,
    "channel": "유튜브 쇼츠",
    "cost": 800000,
    "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인"
+   "campaign": "전환 캠페인",
+   "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
+   "posted_at": "2026-11-29 20:30",
+   "views": 38104,
+   "likes": 332,
+   "comments": 85,
+   "shares": 0,
+   "saves": 0
   },
   {
    "name": "한결",
@@ -158,6 +165,72 @@
   {
    "inviter": "6af5867f963745c0cc1cd242",
    "at": "2026-11-22 03:37",
+   "os": "아이폰",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd242",
+   "at": "2026-11-26 10:44",
+   "os": "아이폰",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd242",
+   "at": "2026-11-26 19:41",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd242",
+   "at": "2026-11-27 19:40",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd242",
+   "at": "2026-11-27 23:33",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd242",
+   "at": "2026-11-27 23:55",
+   "os": "아이폰",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd242",
+   "at": "2026-11-28 01:53",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd242",
+   "at": "2026-11-28 04:56",
+   "os": "아이폰",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd242",
+   "at": "2026-11-28 05:20",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd242",
+   "at": "2026-11-28 10:55",
+   "os": "아이폰",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd242",
+   "at": "2026-11-28 18:02",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd242",
+   "at": "2026-11-29 17:59",
    "os": "아이폰",
    "via": "code"
   },
@@ -549,6 +622,54 @@
    "inviter": "6af5867f963745c0cc1cd23e",
    "at": "2026-11-25 20:51",
    "os": "아이폰",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd23e",
+   "at": "2026-11-26 12:30",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd23e",
+   "at": "2026-11-26 23:44",
+   "os": "아이폰",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd23e",
+   "at": "2026-11-27 00:31",
+   "os": "안드로이드",
+   "via": "link"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd23e",
+   "at": "2026-11-28 15:15",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd23e",
+   "at": "2026-11-29 13:56",
+   "os": "아이폰",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd23e",
+   "at": "2026-11-29 14:12",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd23e",
+   "at": "2026-11-29 19:58",
+   "os": "아이폰",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd23e",
+   "at": "2026-11-29 21:42",
+   "os": "안드로이드",
    "via": "code"
   },
   {
@@ -1579,8 +1700,38 @@
   },
   {
    "inviter": "6af5867f963745c0cc1cd240",
+   "at": "2026-11-26 18:31",
+   "os": "아이폰",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd240",
    "at": "2026-11-26 19:46",
    "os": "아이폰",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd240",
+   "at": "2026-11-26 22:35",
+   "os": "아이폰",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd240",
+   "at": "2026-11-27 14:03",
+   "os": "아이폰",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd240",
+   "at": "2026-11-28 04:27",
+   "os": "아이폰",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867f963745c0cc1cd240",
+   "at": "2026-11-29 02:05",
+   "os": "안드로이드",
    "via": "code"
   },
   {
@@ -1698,45 +1849,111 @@
    "via": "link"
   },
   {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-26 10:44",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd242",
-   "at": "2026-11-26 19:41",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-26 12:30",
-   "os": "안드로이드",
-   "via": "code"
-  },
-  {
    "inviter": "6af57ebb9da3d4668e933468",
    "at": "2026-11-26 23:26",
    "os": "안드로이드",
    "via": "code"
   },
   {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-26 23:44",
-   "os": "아이폰",
-   "via": "code"
-  },
-  {
-   "inviter": "6af5867f963745c0cc1cd23e",
-   "at": "2026-11-27 00:31",
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-29 20:34",
    "os": "안드로이드",
    "via": "link"
   },
   {
-   "inviter": "6af5867f963745c0cc1cd240",
-   "at": "2026-11-26 22:35",
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-29 20:57",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-29 21:10",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-29 21:11",
    "os": "아이폰",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-29 21:13",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-29 21:29",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-29 21:56",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-29 22:14",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-29 22:43",
+   "os": "아이폰",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-29 23:01",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-29 23:09",
+   "os": "안드로이드",
+   "via": "link"
+  },
+  {
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-29 23:37",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-30 00:15",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-30 00:27",
+   "os": "아이폰",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-30 01:27",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-30 08:22",
+   "os": "안드로이드",
+   "via": "code"
+  },
+  {
+   "inviter": "6af5867e963745c0cc1cd23a",
+   "at": "2026-11-30 08:35",
+   "os": "안드로이드",
    "via": "code"
   }
  ],
@@ -1778,15 +1995,16 @@
    ]
   ]
  },
- "mongo_as_of": "2026-11-27 10:26",
+ "mongo_as_of": "2026-11-30 09:15",
  "mixpanel": {
-  "as_of": "2026-11-27 10:26",
+  "as_of": "2026-11-30 09:15",
   "source": "invite-regist-complete 순 사용자, invite_code 별, 11/15~",
   "by_code": {
-   "GOINGM": 7,
-   "YEOJUN": 59,
-   "YEONJO": 162,
-   "MIYEON": 13
+   "GOINGM": 16,
+   "YEOJUN": 63,
+   "YEONJO": 166,
+   "MIYEON": 13,
+   "NADOSD": 15
   }
  }
 }
