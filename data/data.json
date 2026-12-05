@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05 15:19",
+ "as_of": "2026-12-05 16:22",
  "influencers": [
   {
    "name": "고잉메리미",
@@ -100,7 +100,7 @@
    "campaign": "전환 캠페인",
    "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
    "posted_at": "2026-11-29 20:30",
-   "views": 64798,
+   "views": 65041,
    "likes": 503,
    "comments": 131,
    "shares": 0,
@@ -2157,7 +2157,7 @@
    ]
   ]
  },
- "mongo_as_of": "2026-12-05 15:19",
+ "mongo_as_of": "2026-12-05 16:22",
  "mixpanel": {
   "as_of": "2026-12-01 21:30",
   "source": "invite-regist-complete 순 사용자, invite_code 별, 11/15~",
