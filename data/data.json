@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06 15:26",
+ "as_of": "2026-12-07 03:25",
  "influencers": [
   {
    "name": "고잉메리미",
@@ -100,11 +100,21 @@
    "campaign": "전환 캠페인",
    "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
    "posted_at": "2026-11-29 20:30",
-   "views": 67517,
-   "likes": 522,
+   "views": 69097,
+   "likes": 534,
    "comments": 130,
    "shares": 0,
-   "saves": 0
+   "saves": 0,
+   "day7": {
+    "views": 69097,
+    "likes": 534,
+    "comments": 130,
+    "shares": 0,
+    "saves": 0,
+    "signups_code": 20,
+    "signups_link": 2,
+    "recorded_at": "2026-12-07 03:25"
+   }
   },
   {
    "name": "한결",
