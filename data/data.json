@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10 22:10",
+ "as_of": "2026-12-11 10:25",
  "influencers": [
   {
    "name": "고잉메리미",
@@ -100,8 +100,8 @@
    "campaign": "전환 캠페인",
    "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
    "posted_at": "2026-11-29 20:30",
-   "views": 76148,
-   "likes": 564,
+   "views": 76589,
+   "likes": 567,
    "comments": 147,
    "shares": 0,
    "saves": 0,
@@ -137,6 +137,30 @@
    "uploaded": false,
    "channel": "인스타그램 릴스",
    "cost": 850000,
+   "cost_note": "3.3% 떼기 전",
+   "campaign": "전환 캠페인"
+  },
+  {
+   "name": "신은희",
+   "code": "EUNHEE",
+   "link": "https://ahealth.onelink.me/0mmS/eunhee",
+   "user_id": "",
+   "upload": "2026-12-11",
+   "uploaded": false,
+   "channel": "인스타그램 릴스",
+   "cost": 250000,
+   "cost_note": "3.3% 떼기 전",
+   "campaign": "전환 캠페인"
+  },
+  {
+   "name": "조의영역",
+   "code": "JOUIYE",
+   "link": "https://ahealth.onelink.me/0mmS/jouiye",
+   "user_id": "",
+   "upload": "2026-12-13",
+   "uploaded": false,
+   "channel": "인스타그램 릴스",
+   "cost": 300000,
    "cost_note": "3.3% 떼기 전",
    "campaign": "전환 캠페인"
   }
