@@ -163,6 +163,66 @@
    "cost": 300000,
    "cost_note": "3.3% 떼기 전",
    "campaign": "전환 캠페인"
+  },
+  {
+   "name": "정서영",
+   "code": "SEOYNG",
+   "link": "https://ahealth.onelink.me/0mmS/seoyng",
+   "user_id": "",
+   "upload": "",
+   "uploaded": false,
+   "channel": "인스타그램 릴스",
+   "cost": 100000,
+   "cost_note": "3.3% 떼기 전",
+   "campaign": "전환 캠페인"
+  },
+  {
+   "name": "지수",
+   "code": "JISUYG",
+   "link": "https://ahealth.onelink.me/0mmS/jisuyg",
+   "user_id": "",
+   "upload": "",
+   "uploaded": false,
+   "channel": "인스타그램 릴스",
+   "cost": 50000,
+   "cost_note": "3.3% 떼기 전",
+   "campaign": "전환 캠페인"
+  },
+  {
+   "name": "냐냐효빈",
+   "code": "HYOBIN",
+   "link": "https://ahealth.onelink.me/0mmS/hyobin",
+   "user_id": "",
+   "upload": "",
+   "uploaded": false,
+   "channel": "인스타그램 릴스",
+   "cost": 200000,
+   "cost_note": "3.3% 떼기 전",
+   "campaign": "전환 캠페인"
+  },
+  {
+   "name": "쌤앤제인",
+   "code": "SAMJAN",
+   "link": "https://ahealth.onelink.me/0mmS/samjan",
+   "user_id": "",
+   "upload": "",
+   "uploaded": false,
+   "channel": "인스타그램 릴스",
+   "cost": 100000,
+   "cost_note": "3.3% 떼기 전",
+   "campaign": "전환 캠페인"
+  },
+  {
+   "name": "씅새댁",
+   "code": "XXEUNG",
+   "link": "https://ahealth.onelink.me/0mmS/xxeung",
+   "user_id": "",
+   "upload": "",
+   "uploaded": false,
+   "channel": "인스타그램 릴스",
+   "cost": 150000,
+   "cost_note": "3.3% 떼기 전",
+   "campaign": "전환 캠페인"
   }
  ],
  "signups": [

@@ -12,6 +12,7 @@ e = html.escape
 DASH = '<span class="muted">-</span>'
 
 def day(s):
+    if not s: return "미정"
     y, m, dd = map(int, s[:10].split("-"))
     return f"{m}월 {dd}일({WD[date(y, m, dd).weekday()]})"
 
