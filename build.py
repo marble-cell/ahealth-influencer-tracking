@@ -61,7 +61,7 @@ for i in infl:
     if i["uploaded"]:
         n = c + l
         when = f'{day(i["upload"])}<br>{clock(i["posted_at"])}<br><span class="idx good">업로드 완료</span>'
-        m = "".join(f'<td class="n">{i[k]:,}</td>' for k in KEYS)
+        m = "".join(f'<td class="n">{i[k]:,}</td>' if isinstance(i.get(k), int) else '<td class="n">-</td>' for k in KEYS)
         m += f'<td class="n g"><b>{c}명</b></td><td class="n"><b>{l}명</b></td><td class="n"><b>{n}명</b></td><td class="n"><b>{pct(n, i["views"])}</b></td>'
         m += f'<td class="n g"><b>{won1(i["cost"] / i["views"])}</b></td><td class="n"><b>{won(i["cost"] / n) if n else "-"}</b></td>'
     else:
@@ -70,7 +70,7 @@ for i in infl:
     rows += (f'<tr><td>{who(i)}</td><td>{when}</td><td class="n">{man(i["cost"])}{note}</td>{m}'
              f'<td><code>{e(i["code"])}</code><br><a href="{e(i["link"])}">{e(i["link"].replace("https://", ""))}</a></td></tr>')
 rows += (f'<tr class="sum"><td><b>총합계</b><br><span class="muted">계약 {len(infl)}명 · 업로드 {len(up)}명</span></td><td></td><td class="n"><b>{man(all_cost)}</b><br><span class="muted">업로드분 {man(up_cost)}</span></td>'
-         + "".join(f'<td class="n"><b>{sum(i[k] for i in up):,}</b></td>' for k in KEYS)
+         + "".join(f'<td class="n"><b>{sum(i.get(k) or 0 for i in up):,}</b></td>' for k in KEYS)
          + f'<td class="n g"><b>{n_code}명</b></td><td class="n"><b>{n_link}명</b></td><td class="n"><b>{total}명</b></td><td class="n"><b>{pct(total, up_views)}</b></td>'
          + f'<td class="n g"><b>{won1(up_cost / up_views)}</b></td><td class="n"><b>{won(up_cost / total)}</b></td><td><span class="muted">단가는 업로드분 비용 기준</span></td></tr>')
 
