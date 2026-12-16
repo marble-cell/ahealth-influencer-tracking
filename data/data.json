@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16 15:26",
+  "as_of": "2026-12-16 21:23",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -263,7 +263,7 @@
       "code": "HEYAJI",
       "link": "https://ahealth.onelink.me/0mmS/heyaji",
       "user_id": "6b17b0b9778efceaf159b6a0",
-      "upload": "2026-12-14",
+      "upload": "",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 350000,
@@ -380,7 +380,7 @@
       "code": "RUNMIL",
       "link": "https://ahealth.onelink.me/0mmS/runmil",
       "user_id": "6b2209d0c7786e8b85dd25a8",
-      "upload": "2026-12-27",
+      "upload": "2027-01-02",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 400000,
@@ -497,7 +497,7 @@
       "code": "HAESOL",
       "link": "https://ahealth.onelink.me/0mmS/haesol",
       "user_id": "",
-      "upload": "",
+      "upload": "2026-12-29",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 150000,
@@ -510,7 +510,7 @@
       "code": "DORONG",
       "link": "https://ahealth.onelink.me/0mmS/dorong",
       "user_id": "6b2209d4c7786e8b85dd25c8",
-      "upload": "",
+      "upload": "2026-12-29",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 100000,
@@ -627,7 +627,7 @@
       "code": "SIYEON",
       "link": "https://ahealth.onelink.me/0mmS/siyeon",
       "user_id": "6b2209d7c7786e8b85dd25d8",
-      "upload": "",
+      "upload": "2026-12-23",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 50000,
@@ -3038,6 +3038,12 @@
       "at": "2026-12-16 14:05",
       "os": "아이폰",
       "via": "code"
+    },
+    {
+      "inviter": "6b17b0b9778efceaf159b6a0",
+      "at": "2026-12-16 21:08",
+      "os": "아이폰",
+      "via": "code"
     }
   ],
   "kr_paid": {
@@ -3078,9 +3084,9 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-16 15:26",
+  "mongo_as_of": "2026-12-16 21:23",
   "mixpanel": {
-    "as_of": "2026-12-16 15:26",
+    "as_of": "2026-12-16 21:23",
     "source": "invite-regist-complete 순 사용자, invite_code 별, 11/15~",
     "by_code": {
       "YEONJO": 180,
