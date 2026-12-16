@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16 10:25",
+ "as_of": "2026-12-16 12:45",
  "influencers": [
   {
    "name": "고잉메리미",
@@ -13,9 +13,9 @@
    "cost_note": "VAT 별도",
    "post": "https://www.instagram.com/reel/Df6rhsqSCyJ/",
    "posted_at": "2026-11-19 17:48",
-   "views": 144000,
-   "likes": 610,
-   "comments": 20,
+   "views": 281871,
+   "likes": 895,
+   "comments": 25,
    "shares": 112,
    "saves": 98,
    "campaign": "조회 캠페인",
@@ -42,9 +42,9 @@
    "cost_note": "3.3% 떼기 전",
    "post": "https://www.instagram.com/reel/Df8bijhzXyq/",
    "posted_at": "2026-11-20 10:05",
-   "views": 394000,
-   "likes": 7810,
-   "comments": 97,
+   "views": 503631,
+   "likes": 9439,
+   "comments": 103,
    "shares": 1614,
    "saves": 337,
    "campaign": "조회 캠페인"
@@ -81,9 +81,9 @@
    "campaign": "전환 캠페인",
    "post": "https://www.instagram.com/reel/DgH8icsCKsi/",
    "posted_at": "2026-11-24 21:23",
-   "views": 10000,
-   "likes": 101,
-   "comments": 19,
+   "views": 15983,
+   "likes": 112,
+   "comments": 20,
    "shares": 2,
    "saves": 12
   },
@@ -122,11 +122,16 @@
    "link": "https://ahealth.onelink.me/0mmS/hgyeol",
    "user_id": "6af5867e963745c0cc1cd238",
    "upload": "2026-12-03",
-   "uploaded": false,
+   "uploaded": true,
    "channel": "인스타그램 릴스",
    "cost": 1000000,
    "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인"
+   "campaign": "전환 캠페인",
+   "post": "https://www.instagram.com/reel/DgesMN5AcRr/",
+   "posted_at": "2026-12-03 17:23",
+   "views": 15363,
+   "likes": 84,
+   "comments": 6
   },
   {
    "name": "지스터",
@@ -134,11 +139,16 @@
    "link": "https://ahealth.onelink.me/0mmS/zister",
    "user_id": "6af5867f963745c0cc1cd23c",
    "upload": "2026-12-14",
-   "uploaded": false,
+   "uploaded": true,
    "channel": "인스타그램 릴스",
    "cost": 850000,
    "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인"
+   "campaign": "전환 캠페인",
+   "post": "https://www.instagram.com/reel/Dg7BgfYzbKQ/",
+   "posted_at": "2026-12-14 17:31",
+   "views": 12167,
+   "likes": 40,
+   "comments": 50
   },
   {
    "name": "신은희",
@@ -146,11 +156,16 @@
    "link": "https://ahealth.onelink.me/0mmS/eunhee",
    "user_id": "",
    "upload": "2026-12-11",
-   "uploaded": false,
+   "uploaded": true,
    "channel": "인스타그램 릴스",
    "cost": 250000,
    "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인"
+   "campaign": "전환 캠페인",
+   "post": "https://www.instagram.com/reel/DgyvBsYS-Ie/",
+   "posted_at": "2026-12-11 12:13",
+   "views": 15425,
+   "likes": 130,
+   "comments": 8
   },
   {
    "name": "조의영역",
@@ -158,11 +173,16 @@
    "link": "https://ahealth.onelink.me/0mmS/jouiye",
    "user_id": "",
    "upload": "2026-12-13",
-   "uploaded": false,
+   "uploaded": true,
    "channel": "인스타그램 릴스",
    "cost": 300000,
    "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인"
+   "campaign": "전환 캠페인",
+   "post": "https://www.instagram.com/reel/Dg4tPqJyU91/",
+   "posted_at": "2026-12-13 19:53",
+   "views": 36319,
+   "likes": 177,
+   "comments": 1
   },
   {
    "name": "정서영",
