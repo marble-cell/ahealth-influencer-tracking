@@ -28,7 +28,8 @@
     "signups_code": 7,
     "signups_link": 1,
     "recorded_at": "2026-11-26 21:27"
-   }
+   },
+   "round": "1차"
   },
   {
    "name": "여준영",
@@ -47,7 +48,8 @@
    "comments": 103,
    "shares": 1614,
    "saves": 337,
-   "campaign": "조회 캠페인"
+   "campaign": "조회 캠페인",
+   "round": "1차"
   },
   {
    "name": "유연조",
@@ -66,7 +68,8 @@
    "likes": 4604,
    "comments": 98,
    "shares": 11258,
-   "saves": 535
+   "saves": 535,
+   "round": "1차"
   },
   {
    "name": "고도비만 미연이",
@@ -85,7 +88,8 @@
    "likes": 113,
    "comments": 20,
    "shares": 2,
-   "saves": 12
+   "saves": 12,
+   "round": "1차"
   },
   {
    "name": "나도 산다",
@@ -114,7 +118,8 @@
     "signups_code": 20,
     "signups_link": 2,
     "recorded_at": "2026-12-07 03:25"
-   }
+   },
+   "round": "1차"
   },
   {
    "name": "한결",
@@ -131,7 +136,8 @@
    "posted_at": "2026-12-03 17:23",
    "views": 15364,
    "likes": 84,
-   "comments": 6
+   "comments": 6,
+   "round": "1차"
   },
   {
    "name": "지스터",
@@ -148,7 +154,8 @@
    "posted_at": "2026-12-14 17:31",
    "views": 12170,
    "likes": 40,
-   "comments": 50
+   "comments": 50,
+   "round": "1차"
   },
   {
    "name": "신은희",
@@ -165,7 +172,8 @@
    "posted_at": "2026-12-11 12:13",
    "views": 15575,
    "likes": 130,
-   "comments": 8
+   "comments": 8,
+   "round": "2차"
   },
   {
    "name": "조의영역",
@@ -182,7 +190,8 @@
    "posted_at": "2026-12-13 19:53",
    "views": 36431,
    "likes": 181,
-   "comments": 1
+   "comments": 1,
+   "round": "2차"
   },
   {
    "name": "정서영",
@@ -194,7 +203,8 @@
    "channel": "인스타그램 릴스",
    "cost": 100000,
    "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인"
+   "campaign": "전환 캠페인",
+   "round": "2차"
   },
   {
    "name": "지수",
@@ -206,7 +216,8 @@
    "channel": "인스타그램 릴스",
    "cost": 50000,
    "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인"
+   "campaign": "전환 캠페인",
+   "round": "2차"
   },
   {
    "name": "냐냐효빈",
@@ -218,7 +229,8 @@
    "channel": "인스타그램 릴스",
    "cost": 200000,
    "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인"
+   "campaign": "전환 캠페인",
+   "round": "2차"
   },
   {
    "name": "쌤앤제인",
@@ -230,7 +242,8 @@
    "channel": "인스타그램 릴스",
    "cost": 100000,
    "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인"
+   "campaign": "전환 캠페인",
+   "round": "2차"
   },
   {
    "name": "씅새댁",
@@ -242,7 +255,73 @@
    "channel": "인스타그램 릴스",
    "cost": 150000,
    "cost_note": "3.3% 떼기 전",
-   "campaign": "전환 캠페인"
+   "campaign": "전환 캠페인",
+   "round": "2차"
+  },
+  {
+   "name": "해야지",
+   "code": "HEYAJI",
+   "link": "https://ahealth.onelink.me/0mmS/heyaji",
+   "user_id": "6b17b0b9778efceaf159b6a0",
+   "upload": "2026-12-14",
+   "uploaded": false,
+   "channel": "인스타그램 릴스",
+   "cost": 350000,
+   "cost_note": "3.3% 떼기 전",
+   "campaign": "전환 캠페인",
+   "round": "2차"
+  },
+  {
+   "name": "아는지",
+   "code": "ANEUNJ",
+   "link": "https://ahealth.onelink.me/0mmS/aneunj",
+   "user_id": "6b17b0bc778efceaf159b6ac",
+   "upload": "2026-12-09",
+   "uploaded": false,
+   "channel": "인스타그램 릴스",
+   "cost": 150000,
+   "cost_note": "3.3% 떼기 전",
+   "campaign": "전환 캠페인",
+   "round": "2차"
+  },
+  {
+   "name": "머니스낵",
+   "code": "MOSNAK",
+   "link": "https://ahealth.onelink.me/0mmS/mosnak",
+   "user_id": "6b17b0bb778efceaf159b6a8",
+   "upload": "2026-12-19",
+   "uploaded": false,
+   "channel": "인스타그램 릴스",
+   "cost": 150000,
+   "cost_note": "3.3% 떼기 전",
+   "campaign": "전환 캠페인",
+   "round": "2차"
+  },
+  {
+   "name": "김진선",
+   "code": "JINSUN",
+   "link": "https://ahealth.onelink.me/0mmS/jinsun",
+   "user_id": "6b17b0bb778efceaf159b6aa",
+   "upload": "2026-12-23",
+   "uploaded": false,
+   "channel": "인스타그램 릴스",
+   "cost": 400000,
+   "cost_note": "3.3% 떼기 전",
+   "campaign": "전환 캠페인",
+   "round": "2차"
+  },
+  {
+   "name": "이서린",
+   "code": "SEORIN",
+   "link": "https://ahealth.onelink.me/0mmS/seorin",
+   "user_id": "6b17b0bd778efceaf159b6b4",
+   "upload": "2026-12-28",
+   "uploaded": false,
+   "channel": "인스타그램 릴스",
+   "cost": 100000,
+   "cost_note": "3.3% 떼기 전",
+   "campaign": "전환 캠페인",
+   "round": "2차"
   }
  ],
  "signups": [
