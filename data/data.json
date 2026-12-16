@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16 15:23",
+  "as_of": "2026-12-16 15:26",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -276,7 +276,7 @@
       "code": "ANEUNJ",
       "link": "https://ahealth.onelink.me/0mmS/aneunj",
       "user_id": "6b17b0bc778efceaf159b6ac",
-      "upload": "2026-12-09",
+      "upload": "",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 150000,
@@ -3078,9 +3078,9 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-16 15:23",
+  "mongo_as_of": "2026-12-16 15:26",
   "mixpanel": {
-    "as_of": "2026-12-16 15:23",
+    "as_of": "2026-12-16 15:26",
     "source": "invite-regist-complete 순 사용자, invite_code 별, 11/15~",
     "by_code": {
       "YEONJO": 180,
