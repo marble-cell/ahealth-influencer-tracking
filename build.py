@@ -27,6 +27,16 @@ def won1(n): return f"{n:,.1f}원"
 def pct(a, b): return f"{a / b * 100:.3f}%" if b else "-"   # 조회당 가입 비율
 
 infl, sign, kr = d["influencers"], d["signups"], d["kr_paid"]
+for _i in infl:   # 추적용 회원 ID 가 아직 없는 사람은 이름으로 따로 센다(빈 ID 끼리 가입 수가 섞이지 않게)
+    if not _i["user_id"]: _i["user_id"] = "_" + _i["name"]
+# 2차는 큰 묶음 → 카테고리 → 금액 큰 순으로 보여 준다
+ORDER = [("운동·건강", ["다이어트·감량·유지", "러닝·등산", "운동 강사·건강 정보"]),
+         ("여성·엄마 일상", ["육아·워킹맘", "4050 여성 일상·자기관리", "살림·생활 절약"]),
+         ("절약·재테크", ["짠테크·저축·돈 관리"]),
+         ("가족·돌봄", ["부부·가족 이야기", "투병·부모 돌봄"])]
+CATS = [(g, c) for g, cs in ORDER for c in cs]
+def cat_key(i): return (CATS.index((i["group"], i["category"])) if (i.get("group"), i.get("category")) in CATS else 99, -i["cost"])
+def views_txt(v): return "측정 전" if v is None else (f"{v / 10000:.1f}만" if v >= 10000 else f"{v:,}")
 name_of = {i["user_id"]: i["name"] for i in infl}
 # 가입 합계는 Mixpanel invite-regist-complete(초대 코드별 순 사용자)와 몽고 기록 중 큰 값.
 # 링크 가입은 몽고 기록(event_meta random-point-referral)으로만 구분되므로 몽고 기록의 링크 수를 쓰고 나머지를 초대 코드로 센다.
@@ -58,14 +68,18 @@ def render(members):
     
     def who(i):
         n = f'<a href="{e(i["post"])}"><b>{e(i["name"])}</b></a>' if i.get("post") else f'<b>{e(i["name"])}</b>'
+        if i.get("concept"):
+            m = f' · 평소 조회 {views_txt(i.get("median"))}' if "median" in i else ""
+            return f'{n}<br><span class="muted">{e(i["concept"])}{m}</span>'
         return f'{n}<br><span class="muted">{e(i["channel"])}</span>'
     
     rows = ""
     KEYS = ("views", "likes", "comments", "shares", "saves")
     group = None
     for i in infl:
-        if i["campaign"] != group:
-            group = i["campaign"]
+        g = f'{i["group"]} · {i["category"]}' if i.get("category") else i["campaign"]
+        if g != group:
+            group = g
             rows += f'<tr class="grp"><td colspan="15">{e(group)}</td></tr>'
         c, l = cnt(i["user_id"], "code"), cnt(i["user_id"], "link")
         note = f'<br><span class="muted">{e(i["cost_note"])}</span>' if i["cost_note"] else ""
@@ -79,7 +93,7 @@ def render(members):
             when = f'{day(i["upload"])}<br><span class="idx mid">업로드 예정</span>'
             m = "".join(f'<td class="n{" g" if k in (5, 9) else ""}">{DASH}</td>' for k in range(11))
         rows += (f'<tr><td>{who(i)}</td><td>{when}</td><td class="n">{man(i["cost"])}{note}</td>{m}'
-                 f'<td><code>{e(i["code"])}</code><br><a href="{e(i["link"])}">{e(i["link"].replace("https://", ""))}</a></td></tr>')
+                 + (f'<td><code>{e(i["code"])}</code><br><a href="{e(i["link"])}">{e(i["link"].replace("https://", ""))}</a></td></tr>' if i["code"] else '<td><span class="muted">코드 세팅 전</span></td></tr>'))
     rows += (f'<tr class="sum"><td><b>총합계</b><br><span class="muted">계약 {len(infl)}명 · 업로드 {len(up)}명</span></td><td></td><td class="n"><b>{man(all_cost)}</b><br><span class="muted">업로드분 {man(up_cost)}</span></td>'
              + "".join(f'<td class="n"><b>{sum(i.get(k) or 0 for i in up):,}</b></td>' for k in KEYS)
              + f'<td class="n g"><b>{n_code}명</b></td><td class="n"><b>{n_link}명</b></td><td class="n"><b>{total}명</b></td><td class="n"><b>{pct(total, up_views)}</b></td>'
@@ -144,6 +158,67 @@ def final1(mem):
 <p class="muted">12/6(798명)도 인정선을 넘었지만 그날 조회수가 1만 회 넘게 늘어난 1차 영상이 없어 누구에게도 주지 않았습니다. 미연이·나도 산다·한결은 업로드 뒤 인정선을 넘은 날이 없어 코드와 링크만 셉니다.</p>
 <p class="muted">지스터(12/14)는 Mixpanel이 12/11에 종료돼 AppsFlyer 한국 오가닉 가입으로 같은 규칙을 적용했습니다. 기준 {z["baseline"]:.0f}명, 인정선 {z["line"]:.0f}명에 {", ".join(f"{k.replace('-', '/')} {v}명" for k, v in z["days"])}으로 넘은 날이 없습니다.</p></section>"""
 
+def med_of(xs):
+    xs = sorted(x for x in xs if x is not None)
+    if not xs: return None
+    k = len(xs) // 2
+    return xs[k] if len(xs) % 2 else (xs[k - 1] + xs[k]) / 2
+
+def cat_perf(mem):
+    """2차 카테고리별 성과. 조회·가입·단가는 업로드한 사람만 센다."""
+    def row(label, ms, big):
+        up = [i for i in ms if i["uploaded"]]
+        cost = sum(i["cost"] for i in ms); uc = sum(i["cost"] for i in up)
+        v = sum(i.get("views") or 0 for i in up); sg = sum(cnt(i["user_id"]) for i in up)
+        md = med_of([i.get("median") for i in ms])
+        tag = "b" if big else "span"
+        return (f'<tr{" class=\"grp\"" if big else ""}><td><{tag}>{e(label)}</{tag}></td><td class="n">{len(ms)}명</td><td class="n">{man(cost)}</td>'
+                f'<td class="n">{views_txt(round(md)) if md is not None else "-"}</td><td class="n g">{len(up)}명</td>'
+                f'<td class="n">{f"{v:,}회" if up else DASH}</td><td class="n">{f"{sg}명" if up else DASH}</td>'
+                f'<td class="n g">{won1(uc / v) if v else DASH}</td><td class="n">{won(uc / sg) if sg else DASH}</td></tr>')
+    body = ""
+    for g, cs in ORDER:
+        gm = [i for i in mem if i.get("group") == g]
+        if not gm: continue
+        body += row(g, gm, True)
+        for c in cs:
+            cm = [i for i in gm if i.get("category") == c]
+            if cm: body += row(c, cm, False)
+    body += row("2차 전체", mem, False).replace("<tr>", '<tr class="sum">', 1)
+    head = ('<thead><tr><th>묶음 · 카테고리</th><th class="n">인원</th><th class="n">계약 금액</th><th class="n" title="사람마다 최근 릴스 10개 조회 중앙값을 구하고, 그 값들의 중앙값">평소 조회</th>'
+            '<th class="n g">업로드</th><th class="n">업로드분 조회</th><th class="n">가입</th><th class="n g">조회 1회당</th><th class="n">가입 1명당</th></tr></thead>')
+    return (f'<section><h2>2차 카테고리별 성과</h2><p class="muted">조회·가입·단가는 업로드한 사람만 셉니다. 평소 조회는 사람마다 최근 릴스 10개 조회 중앙값을 구한 뒤 그 값들의 중앙값입니다.</p>'
+            f'<div class="scroll"><table class="kr" style="min-width:820px">{head}<tbody>{body}</tbody></table></div></section>')
+
+def concept_tab(mem):
+    """2차 계정·컨셉: 큰 묶음 → 카테고리 카드, 사람마다 릴스 맨 위 8개 썸네일."""
+    n = len(mem); tot = sum(i["cost"] for i in mem)
+    chips = " · ".join(f'{g} {sum(1 for i in mem if i.get("group") == g)}명' for g, _ in ORDER)
+    out = f'<section><h2>2차 계정·컨셉</h2><p class="muted">{n}명 · 계약 금액 {man(tot)} · {chips}. 썸네일은 각 계정 릴스 탭 맨 위 8개(고정 게시물 포함)를 12/17에 찍은 것이고, 아래 숫자가 그 영상 조회수입니다. 평소 조회는 최근 릴스 10개 조회 중앙값입니다.</p></section>'
+    for g, cs in ORDER:
+        gm = [i for i in mem if i.get("group") == g]
+        if not gm: continue
+        out += f'<section><h2>{e(g)} <span class="muted" style="font-size:15px;font-weight:600">{len(gm)}명 · {man(sum(i["cost"] for i in gm))}</span></h2>'
+        for c in cs:
+            cm = sorted([i for i in gm if i.get("category") == c], key=lambda i: -i["cost"])
+            if not cm: continue
+            rows = ""
+            for i in cm:
+                h = i.get("handle", "")
+                img = f'<img src="{e(i["thumb"])}" alt="{e(i["name"])} 릴스 맨 위 8개" loading="lazy" style="width:360px;border-radius:10px;display:block">' if i.get("thumb") else '<span class="muted">화면 찍기 전</span>'
+                acct = (f'<a href="https://www.instagram.com/{e(h)}/reels/"><b>{e(i["name"])}</b></a><br><span class="muted">@{e(h)}</span>'
+                        f'<br><span style="display:inline-block;margin-top:6px">{e(i.get("concept", ""))}</span>')
+                if i["uploaded"] and i.get("post"): acct += f'<br><span class="idx good">업로드 완료</span> <a href="{e(i["post"])}">업로드본 보기</a>'
+                mn = i.get("median_n") or 0
+                md = views_txt(i.get("median")) + (f'<br><span class="muted">({mn}개 기준)</span>' if i.get("median") is not None and mn < 10 else "")
+                fol = f'<br><span class="muted">팔로워 {e(i["followers"])}</span>' if i.get("followers") not in (None, "", "-") else ""
+                rows += (f'<tr><td>{img}</td><td>{acct}</td><td class="n">{man(i["cost"])}</td><td class="n">{md}</td>'
+                         f'<td>{e(i.get("persona", ""))}{fol}<br><span class="muted">{e(i.get("audience", ""))}</span></td></tr>')
+            out += (f'<h3 style="margin:18px 0 8px">{e(c)} <span class="muted" style="font-size:13px">{len(cm)}명 · {man(sum(i["cost"] for i in cm))}</span></h3>'
+                    f'<div class="scroll"><table class="kr cpt" style="min-width:980px"><thead><tr><th>릴스 맨 위 8개</th><th>계정 · 컨셉</th><th class="n">금액</th><th class="n">평소 조회</th><th>나이대 · 팔로워층</th></tr></thead><tbody>{rows}</tbody></table></div>')
+        out += '</section>'
+    return out
+
 GOAL = {"조회 캠페인": ("조회수", "목표 누적 500만 회", "조회 1회당 비용", "목표 1원 안팎"),
         "전환 캠페인": ("가입", "초대 코드와 링크 합계", "가입 1명당 비용", "목표 3,000원 이하")}
 page = f"""<title>인플루언서 가입 트래킹</title><meta name="claude:viewport-fit-sides" content="cover"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;800&display=swap"><style>{css}
@@ -152,6 +227,7 @@ td.n,th.n{{text-align:right;white-space:nowrap}}
 code{{font:600 13.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--card);border-radius:6px;padding:2px 7px}}
 table.all{{min-width:1380px;font-size:14px}}table.all th,table.all td{{padding:11px 10px}}th.c{{text-align:center}}.g{{border-left:1px solid var(--line)}}table.all td:first-child,table.all td:nth-child(2){{white-space:nowrap}}table.log{{min-width:520px}}table.kr{{min-width:480px}}
 .camps{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}.camps article{{background:transparent;padding:0}}.camps h3{{margin-bottom:2px}}.pair{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}}@media(max-width:900px){{.camps{{grid-template-columns:1fr}}}}@media(max-width:480px){{.pair{{grid-template-columns:1fr}}}}
+table.cpt td{{vertical-align:top}}table.cpt td:first-child{{width:376px}}
 tr.sum td{{background:var(--head)}}tr.grp td{{background:var(--brand-soft);color:var(--brand-ink);font-weight:700;font-size:13.5px;padding:8px 10px}}
 </style>
 <main>
@@ -168,12 +244,16 @@ HEAD = '''<thead><tr><th rowspan="2">인플루언서</th><th rowspan="2">업로�
 tabs = panes = ""
 for k, rnd in enumerate(("1차", "2차")):
     mem = [i for i in infl if i.get("round") == rnd]
+    if rnd == "2차": mem.sort(key=cat_key)
     cc, rr = render(mem)
     tot = sum(cnt(i["user_id"]) for i in mem); nup = sum(1 for i in mem if i["uploaded"])
     tabs += f'<button data-p="r{k+1}" class="{"active-section" if k == 0 else ""}">{rnd} 캠페인 · {len(mem)}명</button>'
     panes += (f'<div class="pane" id="r{k+1}"{"" if k == 0 else " hidden"}>' + (final1(mem) if rnd == "1차" else "") + f'<section><h2>{rnd} 핵심</h2><p class="muted">계약 {len(mem)}명 · 업로드 {nup}명 · 가입 합계 {tot}명</p><div class="camps">{cc}</div></section>'
-              f'<section><h2>{rnd} 인플루언서별</h2><p class="muted">이름을 누르면 올라간 게시물이 열립니다. CVR은 조회 대비 가입 비율입니다. {SRC}</p>'
+              + (cat_perf(mem) if rnd == "2차" else "") + f'<section><h2>{rnd} 인플루언서별</h2><p class="muted">이름을 누르면 올라간 게시물이 열립니다. CVR은 조회 대비 가입 비율입니다. {SRC}</p>'
               f'<div class="scroll"><table class="all">{HEAD}<tbody>{rr}</tbody></table></div></section></div>')
+mem2 = sorted([i for i in infl if i.get("round") == "2차"], key=cat_key)
+tabs += f'<button data-p="r3" class="">2차 계정·컨셉 · {len(mem2)}명</button>'
+panes += f'<div class="pane" id="r3" hidden>{concept_tab(mem2)}</div>'
 page = page.format(tabs=tabs, panes=panes) if False else page.replace("{tabs}", tabs).replace("{panes}", panes)
 (HERE / "index.html").write_text(page, encoding="utf8")
 print("ok", sum(cnt(i["user_id"]) for i in infl), len(infl))

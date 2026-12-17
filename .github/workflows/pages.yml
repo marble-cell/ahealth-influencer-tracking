@@ -28,6 +28,7 @@ jobs:
           mkdir -p _site
           { printf '<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'; cat index.html; printf '\n</html>\n'; } > _site/index.html
           touch _site/.nojekyll
+          cp -r thumbs _site/   # 2차 계정·컨셉 탭 썸네일
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

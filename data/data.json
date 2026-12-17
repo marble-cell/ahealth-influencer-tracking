@@ -173,7 +173,17 @@
       "views": 15575,
       "likes": 130,
       "comments": 8,
-      "round": "2차"
+      "round": "2차",
+      "handle": "ssapsa",
+      "group": "운동·건강",
+      "category": "다이어트·감량·유지",
+      "concept": "-33kg 뒤 유지",
+      "persona": "30대 육아맘",
+      "followers": "8.8천",
+      "audience": "3040 여성 감량·러닝",
+      "median": 18500,
+      "median_n": 10,
+      "thumb": "thumbs/ssapsa.jpg"
     },
     {
       "name": "조의영역",
@@ -191,7 +201,17 @@
       "views": 36431,
       "likes": 181,
       "comments": 1,
-      "round": "2차"
+      "round": "2차",
+      "handle": "h_jotv",
+      "group": "운동·건강",
+      "category": "운동 강사·건강 정보",
+      "concept": "다이어트 파스타",
+      "persona": "30대 남성 트레이너",
+      "followers": "5.3천",
+      "audience": "2030 남녀 다이어트·헬스",
+      "median": 29000,
+      "median_n": 10,
+      "thumb": "thumbs/h_jotv.jpg"
     },
     {
       "name": "정서영",
@@ -204,7 +224,17 @@
       "cost": 100000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "jeongmi23funny",
+      "group": "가족·돌봄",
+      "category": "투병·부모 돌봄",
+      "concept": "치매 할머니 일상",
+      "persona": "출연 80대 치매 할머니 · 운영은 딸(50대)",
+      "followers": "5.3천",
+      "audience": "4060 여성, 부모 돌봄·치매 가족 공감",
+      "median": 13000,
+      "median_n": 10,
+      "thumb": "thumbs/jeongmi23funny.jpg"
     },
     {
       "name": "지수",
@@ -217,7 +247,17 @@
       "cost": 50000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "jisu.yoga.tes",
+      "group": "운동·건강",
+      "category": "운동 강사·건강 정보",
+      "concept": "강사 운동 일상",
+      "persona": "20대 후반~30대 여성 강사",
+      "followers": "3.9천",
+      "audience": "2030 여성 운동",
+      "median": 1981,
+      "median_n": 9,
+      "thumb": "thumbs/jisu.yoga.tes.jpg"
     },
     {
       "name": "냐냐효빈",
@@ -230,7 +270,17 @@
       "cost": 200000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "nyanya_hyobin",
+      "group": "여성·엄마 일상",
+      "category": "육아·워킹맘",
+      "concept": "가족 상황극",
+      "persona": "30대 육아맘",
+      "followers": "3만",
+      "audience": "2030 육아맘",
+      "median": 28000,
+      "median_n": 9,
+      "thumb": "thumbs/nyanya_hyobin.jpg"
     },
     {
       "name": "쌤앤제인",
@@ -243,7 +293,17 @@
       "cost": 100000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "samandjanebubu",
+      "group": "가족·돌봄",
+      "category": "투병·부모 돌봄",
+      "concept": "투병 부부 산행",
+      "persona": "30대 부부(아내 암 투병)",
+      "followers": "3.4천",
+      "audience": "3040 투병·건강",
+      "median": 13000,
+      "median_n": 10,
+      "thumb": "thumbs/samandjanebubu.jpg"
     },
     {
       "name": "씅새댁",
@@ -256,7 +316,17 @@
       "cost": 150000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "xxeung_home",
+      "group": "여성·엄마 일상",
+      "category": "살림·생활 절약",
+      "concept": "신혼 살림",
+      "persona": "30대 초 신혼(군인 가족)",
+      "followers": "2.4천",
+      "audience": "2030 신혼·군인 가족",
+      "median": 31500,
+      "median_n": 10,
+      "thumb": "thumbs/xxeung_home.jpg"
     },
     {
       "name": "해야지",
@@ -269,7 +339,17 @@
       "cost": 350000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "heyaji.fit",
+      "group": "운동·건강",
+      "category": "다이어트·감량·유지",
+      "concept": "음식별 걸음 수 문답",
+      "persona": "40대 초(41세)",
+      "followers": "1.7만",
+      "audience": "4050 여성 다이어터",
+      "median": 6836,
+      "median_n": 10,
+      "thumb": "thumbs/heyaji.fit.jpg"
     },
     {
       "name": "아는지",
@@ -282,7 +362,17 @@
       "cost": 150000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "ahneunji.moves",
+      "group": "운동·건강",
+      "category": "운동 강사·건강 정보",
+      "concept": "강사 몸매관리 루틴",
+      "persona": "30대 초 여성 필라테스 강사",
+      "followers": "-",
+      "audience": "2030 여성",
+      "median": 5527,
+      "median_n": 9,
+      "thumb": "thumbs/ahneunji.moves.jpg"
     },
     {
       "name": "머니스낵",
@@ -295,7 +385,17 @@
       "cost": 150000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "money_snack_",
+      "group": "절약·재테크",
+      "category": "짠테크·저축·돈 관리",
+      "concept": "내 집 마련 안 줄인 돈",
+      "persona": "30대 남성 직장인",
+      "followers": "9.2천",
+      "audience": "2030 직장인 재테크",
+      "median": 6496,
+      "median_n": 10,
+      "thumb": "thumbs/money_snack_.jpg"
     },
     {
       "name": "김진선",
@@ -308,7 +408,17 @@
       "cost": 400000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "mouth__dieter",
+      "group": "운동·건강",
+      "category": "다이어트·감량·유지",
+      "concept": "PT쌤 시점 상황극",
+      "persona": "30대 여성",
+      "followers": "2.7만",
+      "audience": "2030 여성 다이어터",
+      "median": 104000,
+      "median_n": 10,
+      "thumb": "thumbs/mouth__dieter.jpg"
     },
     {
       "name": "이서린",
@@ -321,7 +431,17 @@
       "cost": 100000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "yunavely_mom",
+      "group": "여성·엄마 일상",
+      "category": "육아·워킹맘",
+      "concept": "사진 한 장 칼로리",
+      "persona": "30대 엄마",
+      "followers": "1.1만",
+      "audience": "3040 엄마",
+      "median": 5623,
+      "median_n": 9,
+      "thumb": "thumbs/yunavely_mom.jpg"
     },
     {
       "name": "둥지",
@@ -334,7 +454,17 @@
       "cost": 200000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "doong.gee",
+      "group": "운동·건강",
+      "category": "러닝·등산",
+      "concept": "러닝으로 돈 버는 법 3",
+      "persona": "30대 초 직장인 여성",
+      "followers": "-",
+      "audience": "2030 직장인 러너",
+      "median": 4494,
+      "median_n": 9,
+      "thumb": "thumbs/doong.gee.jpg"
     },
     {
       "name": "혜니",
@@ -347,7 +477,17 @@
       "cost": 400000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "hyeni_fit",
+      "group": "운동·건강",
+      "category": "다이어트·감량·유지",
+      "concept": "전신운동+식단 사진",
+      "persona": "30대 워킹맘(간호사)",
+      "followers": "7만",
+      "audience": "3040 여성 산후·뱃살 관리",
+      "median": 35500,
+      "median_n": 10,
+      "thumb": "thumbs/hyeni_fit.jpg"
     },
     {
       "name": "오세훈",
@@ -360,7 +500,17 @@
       "cost": 150000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "health_hasehun",
+      "group": "운동·건강",
+      "category": "운동 강사·건강 정보",
+      "concept": "직설 다이어트 조언",
+      "persona": "30대 남성 PT 지도자",
+      "followers": "1.7만",
+      "audience": "2030 다이어트",
+      "median": 14000,
+      "median_n": 9,
+      "thumb": "thumbs/health_hasehun.jpg"
     },
     {
       "name": "다은",
@@ -373,7 +523,17 @@
       "cost": 200000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "cass2000cc",
+      "group": "운동·건강",
+      "category": "러닝·등산",
+      "concept": "러닝·대회 기록",
+      "persona": "30대 여성",
+      "followers": "-",
+      "audience": "2030 러너·하이록스",
+      "median": 20000,
+      "median_n": 9,
+      "thumb": "thumbs/cass2000cc.jpg"
     },
     {
       "name": "윤성",
@@ -386,7 +546,17 @@
       "cost": 400000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "run_military",
+      "group": "운동·건강",
+      "category": "러닝·등산",
+      "concept": "러닝 도전",
+      "persona": "20대 남성",
+      "followers": "1만",
+      "audience": "2030 러너, 남성 많음",
+      "median": 90000,
+      "median_n": 10,
+      "thumb": "thumbs/run_military.jpg"
     },
     {
       "name": "평다빵",
@@ -399,7 +569,17 @@
       "cost": 250000,
       "cost_note": "부가세 별도",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "be_yeon_",
+      "group": "운동·건강",
+      "category": "다이어트·감량·유지",
+      "concept": "다이어터 거짓말 TOP3",
+      "persona": "20대 여성",
+      "followers": "-",
+      "audience": "2030 여성 다이어트",
+      "median": 15500,
+      "median_n": 10,
+      "thumb": "thumbs/be_yeon_.jpg"
     },
     {
       "name": "오늘건강",
@@ -412,7 +592,17 @@
       "cost": 50000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "realokjoo",
+      "group": "운동·건강",
+      "category": "운동 강사·건강 정보",
+      "concept": "작심삼일 홈 스쿼트",
+      "persona": "30대 남성 트레이너",
+      "followers": "-",
+      "audience": "2040 다이어트",
+      "median": 4158,
+      "median_n": 10,
+      "thumb": "thumbs/realokjoo.jpg"
     },
     {
       "name": "주누맘",
@@ -425,7 +615,17 @@
       "cost": 100000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "junumind",
+      "group": "여성·엄마 일상",
+      "category": "육아·워킹맘",
+      "concept": "아기 엄마 건강비서",
+      "persona": "30대 육아맘",
+      "followers": "1.5천",
+      "audience": "3040 육아맘",
+      "median": 14000,
+      "median_n": 7,
+      "thumb": "thumbs/junumind.jpg"
     },
     {
       "name": "송현하",
@@ -438,7 +638,17 @@
       "cost": 300000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "shyeonha",
+      "group": "여성·엄마 일상",
+      "category": "육아·워킹맘",
+      "concept": "아프고 바뀐 주부 일상",
+      "persona": "40대 엄마(중학생 자녀)",
+      "followers": "8천",
+      "audience": "3040 엄마",
+      "median": 14000,
+      "median_n": 9,
+      "thumb": "thumbs/shyeonha.jpg"
     },
     {
       "name": "오윤재",
@@ -451,7 +661,17 @@
       "cost": 200000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "ohyoonjae85",
+      "group": "가족·돌봄",
+      "category": "부부·가족 이야기",
+      "concept": "식단 찍는 사위",
+      "persona": "40대 초 아빠(85년생)",
+      "followers": "5천",
+      "audience": "3040 부부·가족",
+      "median": 83000,
+      "median_n": 9,
+      "thumb": "thumbs/ohyoonjae85.jpg"
     },
     {
       "name": "대오형",
@@ -464,7 +684,17 @@
       "cost": 50000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "daeo_bro",
+      "group": "운동·건강",
+      "category": "러닝·등산",
+      "concept": "부부 러닝·크리스마스",
+      "persona": "40대 남편(부부)",
+      "followers": "3.3천",
+      "audience": "3040 부부",
+      "median": 5052,
+      "median_n": 9,
+      "thumb": "thumbs/daeo_bro.jpg"
     },
     {
       "name": "크리스틴",
@@ -477,7 +707,17 @@
       "cost": 50000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "christine_ahn_",
+      "group": "여성·엄마 일상",
+      "category": "4050 여성 일상·자기관리",
+      "concept": "워킹맘 자기관리",
+      "persona": "40대 워킹맘",
+      "followers": "9.2천",
+      "audience": "3040 여성 자기관리·뷰티",
+      "median": 17500,
+      "median_n": 10,
+      "thumb": "thumbs/christine_ahn_.jpg"
     },
     {
       "name": "정은지",
@@ -490,7 +730,17 @@
       "cost": 350000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "quokka_fintips",
+      "group": "절약·재테크",
+      "category": "짠테크·저축·돈 관리",
+      "concept": "재테크 정보형",
+      "persona": "30대 초 여성 직장인",
+      "followers": "1.5만",
+      "audience": "2030 사회초년생·취준생",
+      "median": 61000,
+      "median_n": 10,
+      "thumb": "thumbs/quokka_fintips.jpg"
     },
     {
       "name": "햇살부부",
@@ -503,7 +753,17 @@
       "cost": 150000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "sunshine_couple_yy",
+      "group": "가족·돌봄",
+      "category": "부부·가족 이야기",
+      "concept": "포인트로 치킨 쿠폰",
+      "persona": "40~50대 부부",
+      "followers": "1만",
+      "audience": "4050 부부",
+      "median": 38500,
+      "median_n": 10,
+      "thumb": "thumbs/sunshine_couple_yy.jpg"
     },
     {
       "name": "도로롱",
@@ -516,7 +776,17 @@
       "cost": 100000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "workingmom_dororong_",
+      "group": "여성·엄마 일상",
+      "category": "육아·워킹맘",
+      "concept": "워킹맘 새해 목표",
+      "persona": "40대 워킹맘",
+      "followers": "2.4천",
+      "audience": "3040 학부모·워킹맘",
+      "median": 10443,
+      "median_n": 10,
+      "thumb": "thumbs/workingmom_dororong_.jpg"
     },
     {
       "name": "오묘씨",
@@ -529,7 +799,17 @@
       "cost": 400000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "omyo_ssi",
+      "group": "여성·엄마 일상",
+      "category": "4050 여성 일상·자기관리",
+      "concept": "툰 캐러셀+릴스",
+      "persona": "40대 여성 캐릭터(툰)",
+      "followers": "4.2만",
+      "audience": "4050 여성",
+      "median": 38000,
+      "median_n": 10,
+      "thumb": "thumbs/omyo_ssi.jpg"
     },
     {
       "name": "비비",
@@ -542,7 +822,17 @@
       "cost": 50000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "bibi.mood_",
+      "group": "여성·엄마 일상",
+      "category": "육아·워킹맘",
+      "concept": "주부 일상·등산",
+      "persona": "40대 엄마(사춘기 남매)",
+      "followers": "1.1천",
+      "audience": "3040 엄마",
+      "median": 2601,
+      "median_n": 10,
+      "thumb": "thumbs/bibi.mood_.jpg"
     },
     {
       "name": "묭언니",
@@ -555,7 +845,17 @@
       "cost": 100000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "myoung.daily",
+      "group": "여성·엄마 일상",
+      "category": "살림·생활 절약",
+      "concept": "다이소 절약 일상",
+      "persona": "40대 애둘맘",
+      "followers": "4.2천",
+      "audience": "3040 주부 절약 쇼핑",
+      "median": 9591,
+      "median_n": 9,
+      "thumb": "thumbs/myoung.daily.jpg"
     },
     {
       "name": "모과장",
@@ -568,7 +868,17 @@
       "cost": 100000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "mogwa_jang",
+      "group": "절약·재테크",
+      "category": "짠테크·저축·돈 관리",
+      "concept": "절약 일상",
+      "persona": "30대 후반(37세) 금융권 엄마",
+      "followers": "1.5천",
+      "audience": "3040 엄마 재테크",
+      "median": 13000,
+      "median_n": 10,
+      "thumb": "thumbs/mogwa_jang.jpg"
     },
     {
       "name": "탱탱",
@@ -581,7 +891,17 @@
       "cost": 50000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "tangtang.saving",
+      "group": "절약·재테크",
+      "category": "짠테크·저축·돈 관리",
+      "concept": "저축 일상",
+      "persona": "20대 후반 여성(출산 앞둠)",
+      "followers": "4.5천",
+      "audience": "2030 여성 저축",
+      "median": 15000,
+      "median_n": 10,
+      "thumb": "thumbs/tangtang.saving.jpg"
     },
     {
       "name": "지후",
@@ -594,7 +914,17 @@
       "cost": 200000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "the_littlehouse__",
+      "group": "여성·엄마 일상",
+      "category": "4050 여성 일상·자기관리",
+      "concept": "50대 산책·집안일",
+      "persona": "50대 후반(58세) 여성",
+      "followers": "1만",
+      "audience": "5060 여성",
+      "median": 22500,
+      "median_n": 10,
+      "thumb": "thumbs/the_littlehouse__.jpg"
     },
     {
       "name": "김생충",
@@ -607,7 +937,17 @@
       "cost": 100000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "kimsaengchoong",
+      "group": "절약·재테크",
+      "category": "짠테크·저축·돈 관리",
+      "concept": "짠테크·N잡",
+      "persona": "30대 초 남성 직장인",
+      "followers": "3.2천",
+      "audience": "2030 직장인 짠테크",
+      "median": 42000,
+      "median_n": 10,
+      "thumb": "thumbs/kimsaengchoong.jpg"
     },
     {
       "name": "등산하는 HYEM",
@@ -620,7 +960,17 @@
       "cost": 150000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "hhhyemnni",
+      "group": "운동·건강",
+      "category": "러닝·등산",
+      "concept": "등산하며 적립",
+      "persona": "30대 여성",
+      "followers": "1만",
+      "audience": "2030 등산",
+      "median": 8765,
+      "median_n": 10,
+      "thumb": "thumbs/hhhyemnni.jpg"
     },
     {
       "name": "시연",
@@ -633,7 +983,17 @@
       "cost": 50000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "sy._.home",
+      "group": "여성·엄마 일상",
+      "category": "살림·생활 절약",
+      "concept": "퇴근 후 틈틈이 걷기",
+      "persona": "30대 중반(90년생) 워킹맘",
+      "followers": "2.3천",
+      "audience": "3040 워킹맘",
+      "median": 10425,
+      "median_n": 10,
+      "thumb": "thumbs/sy._.home.jpg"
     },
     {
       "name": "육남매",
@@ -646,7 +1006,17 @@
       "cost": 50000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "6namma",
+      "group": "가족·돌봄",
+      "category": "부부·가족 이야기",
+      "concept": "시골 부모님 일상",
+      "persona": "30~40대 자녀 + 시골 부모",
+      "followers": "3.5천",
+      "audience": "3050 가족",
+      "median": 12839,
+      "median_n": 10,
+      "thumb": "thumbs/6namma.jpg"
     },
     {
       "name": "이아람",
@@ -659,7 +1029,89 @@
       "cost": 200000,
       "cost_note": "3.3% 떼기 전",
       "campaign": "전환 캠페인",
-      "round": "2차"
+      "round": "2차",
+      "handle": "dangdang_rami",
+      "group": "가족·돌봄",
+      "category": "투병·부모 돌봄",
+      "concept": "부모님 돌봄",
+      "persona": "41세 요양보호사 워킹맘",
+      "followers": "4.4천",
+      "audience": "4050 여성·돌봄 종사자",
+      "median": 40000,
+      "median_n": 9,
+      "thumb": "thumbs/dangdang_rami.jpg"
+    },
+    {
+      "name": "연선",
+      "code": "",
+      "link": "",
+      "user_id": "",
+      "upload": "",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 100000,
+      "cost_note": "",
+      "post": null,
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "ximximxeonxeon",
+      "group": "운동·건강",
+      "category": "다이어트·감량·유지",
+      "concept": "-27kg 감량기",
+      "persona": "20대 여성",
+      "followers": "2.1천",
+      "audience": "2030 여성 감량·패션",
+      "median": 6630,
+      "median_n": 10,
+      "thumb": "thumbs/ximximxeonxeon.jpg",
+      "code_pending": "YEONSN"
+    },
+    {
+      "name": "백간",
+      "code": "",
+      "link": "",
+      "user_id": "",
+      "upload": "",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 500000,
+      "cost_note": "",
+      "post": null,
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "backbombb",
+      "group": "운동·건강",
+      "category": "운동 강사·건강 정보",
+      "concept": "간호사가 쓰는 건강 앱",
+      "persona": "30대 남성 간호사",
+      "followers": "3.2만",
+      "audience": "2030 남녀, 간호·운동·재테크 관심",
+      "median": 61000,
+      "median_n": 9,
+      "thumb": "thumbs/backbombb.jpg"
+    },
+    {
+      "name": "무수코드",
+      "code": "",
+      "link": "",
+      "user_id": "",
+      "upload": "",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 150000,
+      "cost_note": "",
+      "post": null,
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "moosoo_code",
+      "group": "가족·돌봄",
+      "category": "부부·가족 이야기",
+      "concept": "부부 일상 콩트",
+      "persona": "부부 계정",
+      "followers": "",
+      "audience": "부부 일상 콩트 시청자",
+      "median": null,
+      "median_n": 0
     }
   ],
   "signups": [
