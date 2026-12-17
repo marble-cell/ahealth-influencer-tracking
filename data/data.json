@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17 15:25",
+  "as_of": "2026-12-17 15:27",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -365,9 +365,9 @@
       "thumb": "thumbs/heyaji.fit.jpg",
       "account": "40대 유지어터",
       "up_post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
-      "up_views": "1,914",
+      "up_views": "1,998",
       "post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
-      "views": 1980,
+      "views": 1998,
       "views_src": "화면"
     },
     {
@@ -3665,7 +3665,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-17 15:25",
+  "mongo_as_of": "2026-12-17 15:27",
   "mixpanel": {
     "as_of": "2026-12-17 10:30",
     "source": "invite-regist-complete 순 사용자, invite_code 별, 11/15~",
