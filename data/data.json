@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17 15:27",
+  "as_of": "2026-12-17 21:30",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -3597,12 +3597,6 @@
       "via": "code"
     },
     {
-      "inviter": "6b17b0b9778efceaf159b6a0",
-      "at": "2026-12-16 21:08",
-      "os": "아이폰",
-      "via": "code"
-    },
-    {
       "inviter": "6af5867f963745c0cc1cd242",
       "at": "2026-12-16 20:32",
       "os": "아이폰",
@@ -3615,6 +3609,12 @@
       "via": "code"
     },
     {
+      "inviter": "6b17b0b9778efceaf159b6a0",
+      "at": "2026-12-16 21:08",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
       "inviter": "6b17b0ba778efceaf159b6a4",
       "at": "2026-12-17 09:00",
       "os": "아이폰",
@@ -3623,6 +3623,12 @@
     {
       "inviter": "6b17b0b9778efceaf159b6a0",
       "at": "2026-12-17 14:42",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-17 20:43",
       "os": "아이폰",
       "via": "code"
     }
@@ -3665,7 +3671,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-17 15:27",
+  "mongo_as_of": "2026-12-17 21:25",
   "mixpanel": {
     "as_of": "2026-12-17 10:30",
     "source": "invite-regist-complete 순 사용자, invite_code 별, 11/15~",
