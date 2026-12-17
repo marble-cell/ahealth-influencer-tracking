@@ -190,34 +190,86 @@ def cat_perf(mem):
     return (f'<section><h2>2차 카테고리별 성과</h2><p class="muted">조회·가입·단가는 업로드한 사람만 셉니다. 평소 조회는 사람마다 최근 릴스 10개 조회 중앙값을 구한 뒤 그 값들의 중앙값입니다.</p>'
             f'<div class="scroll"><table class="kr" style="min-width:820px">{head}<tbody>{body}</tbody></table></div></section>')
 
+CPT_CSS = """
+#r3{--t1:#202029;--t2:#474753;--sub:#787C92;--ln:#E8E8EE;--nt:#F0F0F3;--bl:#0096FA;color:var(--t1);font-size:14px;line-height:20px}
+#r3 .num{font-family:Nunito,'SF Pro Rounded',-apple-system,sans-serif;font-weight:700}
+#r3 .card{background:#fff;border:0.6px solid var(--ln);border-radius:20px;box-shadow:0 2px 8px #1D1D1F0A;color:var(--t1)}
+#r3 .pad{padding:16px}
+#r3 .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#r3 .kpi .cap{font-size:12px;line-height:16px;color:var(--sub);font-weight:500}
+#r3 .kpi .val{font-size:24px;line-height:32px;margin-top:4px}
+#r3 .kpi .unit{font-size:14px;color:var(--sub);font-weight:500;margin-left:2px}
+#r3 .tag{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:999px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap}
+#r3 .tag.green{background:#DBF6CE;color:#1F9A40}
+#r3 .big{margin-top:44px}
+#r3 .bigtitle{display:flex;align-items:center;gap:8px;margin:0 0 12px}
+#r3 .bigtitle h2{font-size:20px;line-height:28px;font-weight:700;margin:0}
+#r3 .meta{color:var(--sub);font-size:14px;font-weight:500}
+#r3 .cat{margin-top:8px;overflow-x:auto}
+#r3 .cathead{display:flex;align-items:baseline;gap:8px;padding:16px 16px 8px}
+#r3 .cathead h3{font-size:16px;line-height:22px;font-weight:600;margin:0}
+#r3 .cathead .meta{font-size:12px}
+#r3 table{border-collapse:separate;border-spacing:0;width:100%;min-width:0;font-size:14px;background:transparent}
+#r3 th{position:sticky;top:0;z-index:2;background:#fff;text-align:left;font-size:12px;line-height:16px;font-weight:600;color:var(--sub);padding:10px 12px;border-bottom:1px solid var(--ln);white-space:nowrap}
+#r3 td{padding:12px;border-bottom:1px solid var(--nt);vertical-align:top;background:transparent}
+#r3 tr:last-child td{border-bottom:none}
+#r3 td.thumb{width:396px}
+#r3 img.g{width:372px;border-radius:12px;display:block}
+#r3 .name{font-size:16px;line-height:22px;font-weight:600;color:var(--t1);text-decoration:none}
+#r3 .handle{font-size:12px;line-height:16px;color:var(--sub);margin-top:2px}
+#r3 .amt{font-size:18px;line-height:24px;white-space:nowrap}
+#r3 .medv{font-size:16px;line-height:22px;white-space:nowrap}
+#r3 .small{font-size:12px;line-height:16px;color:var(--sub);font-weight:500;background:none;border-radius:0;padding:0;white-space:normal}
+#r3 .concept{font-weight:600;white-space:nowrap}
+#r3 .row2{margin-top:6px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+#r3 a.up{color:var(--bl);text-decoration:none;font-weight:600}
+#r3 .sumt td,#r3 .sumt th{padding:10px 16px}
+@media(max-width:700px){#r3 .kpis{grid-template-columns:repeat(2,1fr)}}
+"""
+BIGCOL = {"운동·건강": ("#FFE8CC", "#FF993D"), "여성·엄마 일상": ("#FCE4EE", "#FF2D55"), "절약·재테크": ("#FFF7D1", "#B38F00"), "가족·돌봄": ("#EBE1FF", "#CB30E0")}
+
 def concept_tab(mem):
-    """2차 계정·컨셉: 큰 묶음 → 카테고리 카드, 사람마다 릴스 맨 위 8개 썸네일."""
-    n = len(mem); tot = sum(i["cost"] for i in mem)
-    chips = " · ".join(f'{g} {sum(1 for i in mem if i.get("group") == g)}명' for g, _ in ORDER)
-    out = f'<section><h2>2차 계정·컨셉</h2><p class="muted">{n}명 · 계약 금액 {man(tot)} · {chips}. 썸네일은 각 계정 릴스 탭 맨 위 8개(고정 게시물 포함)를 12/17에 찍은 것이고, 아래 숫자가 그 영상 조회수입니다. 평소 조회는 최근 릴스 10개 조회 중앙값입니다.</p></section>'
+    """2차 계정·컨셉. 로컬 정리 페이지(2차_계정_컨셉_정리_1217.html)와 같은 화면."""
+    n = len(mem); man_ = lambda ms: sum(i["cost"] for i in ms) // 10000
+    tag = lambda g: f'<span class="tag" style="background:{BIGCOL[g][0]};color:{BIGCOL[g][1]}">{e(g)}</span>'
+    nup = sum(1 for i in mem if i["uploaded"] or i.get("up_post"))
+    def kpi(cap, v, u): return f'<div class="card pad kpi"><div class="cap">{cap}</div><div class="val num">{v}<span class="unit">{u}</span></div></div>'
+    s = [f'<section style="background:none;box-shadow:none;padding:0"><h2>에이헬스 2차 캠페인 {n}명 · 계정과 컨셉</h2><p class="muted">큰 묶음 → 카테고리 → 금액순. 영상 주제로 나누고 나이·성별은 팔로워층 칸에 적었습니다. 썸네일은 12/17 릴스 탭 맨 위 8개, 중앙값은 고정 릴스를 뺀 최근 10개(괄호는 잡힌 개수). 나이대·팔로워층은 화면을 보고 추정했습니다.</p>'
+         f'<div class="kpis" style="margin-top:20px">{kpi("인원", n, "명")}{kpi("합계", man_(mem), "만 원")}{kpi("큰 묶음", len(ORDER), "개")}{kpi("업로드 완료", nup, "명")}</div>']
+    s.append('<div class="card" style="margin-top:20px;overflow-x:auto"><table class="sumt"><tr><th>큰 묶음</th><th>카테고리</th><th>인원</th><th>금액</th><th>사람(금액순)</th></tr>')
+    for g, cs in ORDER:
+        gm = [i for i in mem if i.get("group") == g]; subs = [(c, [i for i in gm if i.get("category") == c]) for c in cs]
+        subs = [(c, ms) for c, ms in subs if ms]
+        for k, (c, ms) in enumerate(subs):
+            first = (f'<td rowspan="{len(subs)}"><a href="#cpt-{e(g)}" style="text-decoration:none">{tag(g)}</a><div class="small" style="margin-top:6px">{len(gm)}명 · {man_(gm)}만</div></td>' if k == 0 else "")
+            ppl = " · ".join(f'{e(i["name"])} {i["cost"] // 10000}' for i in sorted(ms, key=lambda i: -i["cost"]))
+            s.append(f'<tr>{first}<td style="font-weight:600">{e(c)}</td><td class="num">{len(ms)}</td><td class="num" style="white-space:nowrap">{man_(ms)}만</td><td class="small" style="color:var(--t2)">{ppl}</td></tr>')
+    s.append('</table></div></section>')
     for g, cs in ORDER:
         gm = [i for i in mem if i.get("group") == g]
         if not gm: continue
-        out += f'<section><h2>{e(g)} <span class="muted" style="font-size:15px;font-weight:600">{len(gm)}명 · {man(sum(i["cost"] for i in gm))}</span></h2>'
+        s.append(f'<div class="big" id="cpt-{e(g)}"><div class="bigtitle">{tag(g)}<h2>{e(g)}</h2><span class="meta">{len(gm)}명 · {man_(gm)}만 원</span></div>')
         for c in cs:
-            cm = sorted([i for i in gm if i.get("category") == c], key=lambda i: -i["cost"])
-            if not cm: continue
-            rows = ""
-            for i in cm:
-                h = i.get("handle", "")
-                img = f'<img src="{e(i["thumb"])}" alt="{e(i["name"])} 릴스 맨 위 8개" loading="lazy" style="width:360px;border-radius:10px;display:block">' if i.get("thumb") else '<span class="muted">화면 찍기 전</span>'
-                acct = (f'<a href="https://www.instagram.com/{e(h)}/reels/"><b>{e(i["name"])}</b></a><br><span class="muted">@{e(h)}</span>'
-                        f'<br><span style="display:inline-block;margin-top:6px">{e(i.get("concept", ""))}</span>')
-                if i["uploaded"] and i.get("post"): acct += f'<br><span class="idx good">업로드 완료</span> <a href="{e(i["post"])}">업로드본 보기</a>'
-                mn = i.get("median_n") or 0
-                md = views_txt(i.get("median")) + (f'<br><span class="muted">({mn}개 기준)</span>' if i.get("median") is not None and mn < 10 else "")
-                fol = f'<br><span class="muted">팔로워 {e(i["followers"])}</span>' if i.get("followers") not in (None, "", "-") else ""
-                rows += (f'<tr><td>{img}</td><td>{acct}</td><td class="n">{man(i["cost"])}</td><td class="n">{md}</td>'
-                         f'<td>{e(i.get("persona", ""))}{fol}<br><span class="muted">{e(i.get("audience", ""))}</span></td></tr>')
-            out += (f'<h3 style="margin:18px 0 8px">{e(c)} <span class="muted" style="font-size:13px">{len(cm)}명 · {man(sum(i["cost"] for i in cm))}</span></h3>'
-                    f'<div class="scroll"><table class="kr cpt" style="min-width:980px"><thead><tr><th>릴스 맨 위 8개</th><th>계정 · 컨셉</th><th class="n">금액</th><th class="n">평소 조회</th><th>나이대 · 팔로워층</th></tr></thead><tbody>{rows}</tbody></table></div>')
-        out += '</section>'
-    return out
+            ms = sorted([i for i in gm if i.get("category") == c], key=lambda i: (-i["cost"], i["name"]))
+            if not ms: continue
+            s.append(f'<div class="card cat"><div class="cathead"><h3>{e(c)}</h3><span class="meta">{len(ms)}명 · {man_(ms)}만 원</span></div><table><tr><th>릴스 맨 위 8개</th><th>계정</th><th>금액</th><th>조회 중앙값</th><th>나이대 · 팔로워층</th><th>컨셉 · 진행</th></tr>')
+            for i in ms:
+                h = i.get("handle", ""); link = f"https://www.instagram.com/{h}/reels/"
+                img = f'<img class="g" src="{e(i["thumb"])}" loading="lazy" alt="{e(i["name"])} 릴스 맨 위 8개">' if i.get("thumb") else '<span class="small">화면 찍기 전</span>'
+                post = i.get("post") or i.get("up_post")
+                pv = f'{i["views"]:,}' if i["uploaded"] and isinstance(i.get("views"), int) else i.get("up_views", "")
+                up = (f'<div class="row2"><span class="tag green">업로드 완료</span><a class="up" href="{e(post)}">업로드본 보기</a><span class="small">조회 {e(pv)}</span></div>' if post else "")
+                v, k = i.get("median"), i.get("median_n") or 0
+                md = "측정 전" if v is None else views_txt(v) + ("" if k >= 10 else f'<div class="small">({k}개 기준)</div>')
+                fol = i.get("followers") or "-"
+                s.append(f'<tr><td class="thumb"><a href="{link}">{img}</a></td>'
+                         f'<td><a class="name" href="{link}">{e(i["name"])}</a><div class="handle">@{e(h)} · 팔로워 {e(fol)}</div><div class="small" style="margin-top:6px;max-width:220px">{e(i.get("account", ""))}</div></td>'
+                         f'<td class="amt num">{i["cost"] // 10000}<span class="small">만</span></td><td class="medv num">{md}</td>'
+                         f'<td><div style="font-weight:600">{e(i.get("persona", ""))}</div><div class="small" style="margin-top:2px">{e(i.get("audience", ""))}</div></td>'
+                         f'<td><div class="concept">{e(i.get("concept", ""))}</div><div class="small" style="margin-top:4px;color:var(--t2)">{e(i.get("status", ""))}</div>{up}</td></tr>')
+            s.append('</table></div>')
+        s.append('</div>')
+    return "".join(s)
 
 GOAL = {"조회 캠페인": ("조회수", "목표 누적 500만 회", "조회 1회당 비용", "목표 1원 안팎"),
         "전환 캠페인": ("가입", "초대 코드와 링크 합계", "가입 1명당 비용", "목표 3,000원 이하")}
@@ -227,7 +279,6 @@ td.n,th.n{{text-align:right;white-space:nowrap}}
 code{{font:600 13.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--card);border-radius:6px;padding:2px 7px}}
 table.all{{min-width:1380px;font-size:14px}}table.all th,table.all td{{padding:11px 10px}}th.c{{text-align:center}}.g{{border-left:1px solid var(--line)}}table.all td:first-child,table.all td:nth-child(2){{white-space:nowrap}}table.log{{min-width:520px}}table.kr{{min-width:480px}}
 .camps{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}.camps article{{background:transparent;padding:0}}.camps h3{{margin-bottom:2px}}.pair{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}}@media(max-width:900px){{.camps{{grid-template-columns:1fr}}}}@media(max-width:480px){{.pair{{grid-template-columns:1fr}}}}
-table.cpt td{{vertical-align:top}}table.cpt td:first-child{{width:376px}}
 tr.sum td{{background:var(--head)}}tr.grp td{{background:var(--brand-soft);color:var(--brand-ink);font-weight:700;font-size:13.5px;padding:8px 10px}}
 </style>
 <main>
@@ -254,6 +305,7 @@ for k, rnd in enumerate(("1차", "2차")):
 mem2 = sorted([i for i in infl if i.get("round") == "2차"], key=cat_key)
 tabs += f'<button data-p="r3" class="">2차 계정·컨셉 · {len(mem2)}명</button>'
 panes += f'<div class="pane" id="r3" hidden>{concept_tab(mem2)}</div>'
+page = page.replace("</style>", CPT_CSS + "</style>", 1)
 page = page.format(tabs=tabs, panes=panes) if False else page.replace("{tabs}", tabs).replace("{panes}", panes)
 (HERE / "index.html").write_text(page, encoding="utf8")
 print("ok", sum(cnt(i["user_id"]) for i in infl), len(infl))
