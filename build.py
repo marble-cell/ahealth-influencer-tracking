@@ -101,6 +101,49 @@ def render(members):
     
     return camp_cards, rows
 
+def final1(mem):
+    f = d.get("round1_final")
+    if not f: return ""
+    up = f["uplift"]; rows = []; C = S = 0
+    for i in mem:
+        c, l, a = cnt(i["user_id"], "code"), cnt(i["user_id"], "link"), up.get(i["name"], 0)
+        t = c + l + a; C += i["cost"]; S += t
+        rows.append((i["cost"] / t if t else 9e9, f'<tr><td><b>{e(i["name"])}</b><br><span class="muted">{day(i["upload"])}</span></td><td class="n">{man(i["cost"])}</td><td class="n g">{c}명</td><td class="n">{l}명</td><td class="n">{a}명</td><td class="n g"><b>{t}명</b></td><td class="n"><b>{won(i["cost"] / t) if t else "-"}</b></td></tr>'))
+    body = "".join(r for _, r in sorted(rows))
+    tc = sum(cnt(i["user_id"], "code") for i in mem); tl = sum(cnt(i["user_id"], "link") for i in mem); ta = sum(up.values())
+    body += f'<tr class="sum"><td><b>합계</b></td><td class="n"><b>{man(C)}</b></td><td class="n g"><b>{tc}명</b></td><td class="n"><b>{tl}명</b></td><td class="n"><b>{ta}명</b></td><td class="n g"><b>{S}명</b></td><td class="n"><b>{won(C / S)}</b></td></tr>'
+    top2 = sorted(mem, key=lambda i: -(cnt(i["user_id"]) + up.get(i["name"], 0)))[:2]
+    t2 = sum(cnt(i["user_id"]) + up.get(i["name"], 0) for i in top2)
+    b, sd = f["baseline"], f["sd"]; line = b + 2 * sd; mx = max(v for _, v in f["organic_daily"]) * 1.08
+    ups = {i["upload"][5:]: i["name"] for i in mem}
+    bars = "".join(f'<div style="flex:1;text-align:center;font-size:10px"><div class="muted">{v}</div><div style="height:{v / mx * 150:.0f}px;background:{"var(--brand)" if v > line else "#cfd4da"};border-radius:3px 3px 0 0"></div><div class="muted">{k[3:] if k[3:] != "01" else k.replace("-", "/")}</div><div style="height:28px;color:var(--brand-ink);font-size:10px;line-height:1.2">{e(ups.get(k, ""))}</div></div>' for k, v in f["organic_daily"])
+    hl = lambda y, c, t: f'<div style="position:absolute;left:0;right:0;bottom:{y / mx * 150 + 58:.0f}px;border-top:1px dashed {c}"><span style="position:absolute;right:0;top:-17px;font-size:11px;color:{c};background:var(--bg,#fff);padding:0 4px">{t}</span></div>'
+    chart = f'<div style="position:relative;display:flex;align-items:flex-end;gap:3px;min-width:760px;padding-top:8px">{hl(b, "#868e96", f"기준 {b:.0f}명")}{hl(line, "var(--brand-ink)", f"인정선 {line:.0f}명")}{bars}</div>'
+    split = "".join(f'<tr><td>{e(n)}</td><td class="n">{v:,}회</td><td class="n">{c}명</td><td class="n">{r * 100:.1f}%</td><td class="n"><b>{a}명</b></td></tr>' for n, v, c, r, a in f["split"])
+    days = " · ".join(f'{day(x)} {o}명(+{inc}명)' for x, o, inc in f["credited_days"])
+    z = f["zister_af"]; pr = f["paid_reuse"]
+    return f"""<section><h2>1차 최종 성과</h2><p class="muted">{stamp(f["as_of"])} 정리 · 금액은 협업 금액(3.3% 떼기 전, 고잉메리미는 VAT 별도)</p>
+<div class="pair" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div class="kpi"><div class="k">최종 기여 가입</div><div class="v brand">{S}명</div><div class="s">코드 {tc} · 링크 {tl} · 코드 없이 들어온 증분 {ta}</div></div>
+<div class="kpi"><div class="k">가입 1명당 비용</div><div class="v">{won(C / S)}</div><div class="s">같은 기간 한국 유료 광고 약 {f["kr_paid_cpa"]:,}원의 {C / S / f["kr_paid_cpa"]:.1f}배</div></div>
+<div class="kpi"><div class="k">상위 2명 비중</div><div class="v">{t2 / S * 100:.0f}%</div><div class="s">{e(" · ".join(i["name"] for i in top2))} {t2}명</div></div></div>
+<div class="scroll" style="margin-top:16px"><table class="kr" style="min-width:640px"><thead><tr><th>인플루언서</th><th class="n">비용</th><th class="n g">초대 코드</th><th class="n">링크</th><th class="n">코드 없이 들어온 증분</th><th class="n g">최종 기여</th><th class="n">가입 1명당</th></tr></thead><tbody>{body}</tbody></table></div>
+<p class="muted">{e(pr["name"])} 영상은 유료 광고 소재로도 따로 돌려 {pr["signups"]}명을 더 데려왔습니다({man(pr["cost"])}, 가입 1명당 {won(pr["cpa"])}). 이 수는 위 표에 넣지 않았습니다.</p>
+<h3 style="margin-top:22px">계산 방법</h3>
+<p>최종 기여 = 초대 코드 가입 + 링크 가입 + 코드 없이 들어온 증분</p>
+<ol style="line-height:1.75">
+<li>코드·링크 가입은 사람이 직접 남긴 증거라 기간 제한 없이 다 셉니다. 링크 가입은 AppsFlyer가 인플루언서 매체로 잡아 오가닉과 겹치지 않습니다.</li>
+<li>오가닉 증분 = 그날 한국 오가닉 가입 − 기준 {b}명(급등 전 11/14~18 평균). 비율이 아니라 가입 수로 봐서 유료 예산이 바뀌어도 흔들리지 않습니다.</li>
+<li>오가닉 가입은 아무 일 없어도 하루 ±{sd}명쯤 오르내려서 기준 + {sd} × 2 = {line:.0f}명을 넘은 날만 증분으로 인정합니다.</li>
+<li>코드는 가입 뒤에 넣어서 코드 가입자도 오가닉에 이미 들어 있습니다. 그래서 그날 코드 가입을 빼고 남은 증분을 그날 조회수가 1만 회 넘게 늘어난 영상끼리 0.5 × 코드 가입 비중 + 0.5 × 조회수 비중으로 나눕니다. 미국 UGC팀 오가닉 기여 규칙에 초대 코드를 넣어 바꾼 것입니다.</li>
+</ol>
+<h3 style="margin-top:22px">인정된 날</h3>
+<p>{days}. 두 날 증분에서 코드 가입 188명을 빼면 코드 없이 들어온 증분은 {ta}명입니다.</p>
+<div class="scroll"><table class="kr"><thead><tr><th>11/20~21</th><th class="n">늘어난 조회수</th><th class="n">코드 가입</th><th class="n">몫</th><th class="n">코드 없이 들어온 증분</th></tr></thead><tbody>{split}</tbody></table></div>
+<p class="muted" style="margin-top:14px">한국 오가닉 가입 · {e(f["organic_daily_source"])}</p>
+<div class="scroll">{chart}</div>
+<p class="muted">12/6(798명)도 인정선을 넘었지만 그날 조회수가 1만 회 넘게 늘어난 1차 영상이 없어 누구에게도 주지 않았습니다. 미연이·나도 산다·한결은 업로드 뒤 인정선을 넘은 날이 없어 코드와 링크만 셉니다.</p>
+<p class="muted">지스터(12/14)는 Mixpanel이 12/11에 종료돼 AppsFlyer 한국 오가닉 가입으로 같은 규칙을 적용했습니다. 기준 {z["baseline"]:.0f}명, 인정선 {z["line"]:.0f}명에 {", ".join(f"{k.replace('-', '/')} {v}명" for k, v in z["days"])}으로 넘은 날이 없습니다.</p></section>"""
+
 GOAL = {"조회 캠페인": ("조회수", "목표 누적 500만 회", "조회 1회당 비용", "목표 1원 안팎"),
         "전환 캠페인": ("가입", "초대 코드와 링크 합계", "가입 1명당 비용", "목표 3,000원 이하")}
 page = f"""<title>인플루언서 가입 트래킹</title><meta name="claude:viewport-fit-sides" content="cover"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;800&display=swap"><style>{css}
@@ -128,7 +171,7 @@ for k, rnd in enumerate(("1차", "2차")):
     cc, rr = render(mem)
     tot = sum(cnt(i["user_id"]) for i in mem); nup = sum(1 for i in mem if i["uploaded"])
     tabs += f'<button data-p="r{k+1}" class="{"active-section" if k == 0 else ""}">{rnd} 캠페인 · {len(mem)}명</button>'
-    panes += (f'<div class="pane" id="r{k+1}"{"" if k == 0 else " hidden"}><section><h2>{rnd} 핵심</h2><p class="muted">계약 {len(mem)}명 · 업로드 {nup}명 · 가입 합계 {tot}명</p><div class="camps">{cc}</div></section>'
+    panes += (f'<div class="pane" id="r{k+1}"{"" if k == 0 else " hidden"}>' + (final1(mem) if rnd == "1차" else "") + f'<section><h2>{rnd} 핵심</h2><p class="muted">계약 {len(mem)}명 · 업로드 {nup}명 · 가입 합계 {tot}명</p><div class="camps">{cc}</div></section>'
               f'<section><h2>{rnd} 인플루언서별</h2><p class="muted">이름을 누르면 올라간 게시물이 열립니다. CVR은 조회 대비 가입 비율입니다. {SRC}</p>'
               f'<div class="scroll"><table class="all">{HEAD}<tbody>{rr}</tbody></table></div></section></div>')
 page = page.format(tabs=tabs, panes=panes) if False else page.replace("{tabs}", tabs).replace("{panes}", panes)
