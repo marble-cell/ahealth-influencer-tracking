@@ -156,7 +156,8 @@ def final1(mem):
 <p class="muted" style="margin-top:14px">한국 오가닉 가입 · {e(f["organic_daily_source"])}</p>
 <div class="scroll">{chart}</div>
 <p class="muted">12/6(798명)도 인정선을 넘었지만 그날 조회수가 1만 회 넘게 늘어난 1차 영상이 없어 누구에게도 주지 않았습니다. 미연이·나도 산다·한결은 업로드 뒤 인정선을 넘은 날이 없어 코드와 링크만 셉니다.</p>
-<p class="muted">지스터(12/14)는 Mixpanel이 12/11에 종료돼 AppsFlyer 한국 오가닉 가입으로 같은 규칙을 적용했습니다. 기준 {z["baseline"]:.0f}명, 인정선 {z["line"]:.0f}명에 {", ".join(f"{k.replace('-', '/')} {v}명" for k, v in z["days"])}으로 넘은 날이 없습니다.</p></section>"""
+<p class="muted">지스터(12/14)는 Mixpanel이 12/11에 종료돼 AppsFlyer 한국 오가닉 가입으로 같은 규칙을 적용했습니다. 기준 {z["baseline"]:.0f}명, 인정선 {z["line"]:.0f}명에 {", ".join(f"{k.replace('-', '/')} {v}명" for k, v in z["days"])}으로 넘은 날이 없습니다.</p>
+<p class="muted">춘자·건강봇 같은 온드미디어는 계산에서 뺐습니다. 11/20~21 한국 계정 조회는 하루 1.7만~1.9만 회로 평소와 같았고 춘자가 하루 30만~61만 회 늘어난 11/24~26·12/4에도 한국 오가닉 가입은 오르지 않았습니다.</p></section>"""
 
 def med_of(xs):
     xs = sorted(x for x in xs if x is not None)
