@@ -128,6 +128,8 @@ def final1(mem):
     body += f'<tr class="sum"><td><b>합계</b></td><td class="n"><b>{man(C)}</b></td><td class="n g"><b>{tc}명</b></td><td class="n"><b>{tl}명</b></td><td class="n"><b>{ta}명</b></td><td class="n g"><b>{S}명</b></td><td class="n"><b>{won(C / S)}</b></td></tr>'
     top2 = sorted(mem, key=lambda i: -(cnt(i["user_id"]) + up.get(i["name"], 0)))[:2]
     t2 = sum(cnt(i["user_id"]) + up.get(i["name"], 0) for i in top2)
+    sp = f["split"]; tcode = sum(x[2] for x in sp); tview = sum(x[1] for x in sp); x0 = sp[0]
+    ex = f'{x0[0]} (코드 {x0[2] / tcode:.0%} + 조회수 {x0[1] / tview:.0%}) ÷ 2 = {x0[3]:.0%} → 코드 없이 들어온 {ta}명 × {x0[3]:.0%} = {x0[4]}명'
     b, sd = f["baseline"], f["sd"]; line = b + 2 * sd; mx = max(v for _, v in f["organic_daily"]) * 1.08
     ups = {i["upload"][5:]: i["name"] for i in mem}
     bars = "".join(f'<div style="flex:1;text-align:center;font-size:10px"><div class="muted">{v}</div><div style="height:{v / mx * 150:.0f}px;background:{"var(--brand)" if v > line else "#cfd4da"};border-radius:3px 3px 0 0"></div><div class="muted">{k[3:] if k[3:] != "01" else k.replace("-", "/")}</div><div style="height:28px;color:var(--brand-ink);font-size:10px;line-height:1.2">{e(ups.get(k, ""))}</div></div>' for k, v in f["organic_daily"])
@@ -148,7 +150,9 @@ def final1(mem):
 <li>코드·링크 가입은 사람이 직접 남긴 증거라 기간 제한 없이 다 셉니다. 링크 가입은 AppsFlyer가 인플루언서 매체로 잡아 오가닉과 겹치지 않습니다.</li>
 <li>오가닉 증분 = 그날 한국 오가닉 가입 − 기준 {b}명(급등 전 11/14~18 평균). 비율이 아니라 가입 수로 봐서 유료 예산이 바뀌어도 흔들리지 않습니다.</li>
 <li>오가닉 가입은 아무 일 없어도 하루 ±{sd}명쯤 오르내려서 기준 + {sd} × 2 = {line:.0f}명을 넘은 날만 증분으로 인정합니다.</li>
-<li>코드는 가입 뒤에 넣어서 코드 가입자도 오가닉에 이미 들어 있습니다. 그래서 그날 코드 가입을 빼고 남은 증분을 그날 조회수가 1만 회 넘게 늘어난 영상끼리 0.5 × 코드 가입 비중 + 0.5 × 조회수 비중으로 나눕니다. 미국 UGC팀 오가닉 기여 규칙에 초대 코드를 넣어 바꾼 것입니다.</li>
+<li>초대 코드는 앱에 가입한 뒤에 넣습니다. 그래서 코드를 넣은 사람도 위 증분 안에 이미 들어 있습니다. 이 사람들은 누구 코드인지 보이니 그 인플루언서 몫으로 먼저 뺍니다.</li>
+<li>남은 사람은 영상을 보고 왔지만 코드를 안 넣어서 누구 영상을 봤는지 모르는 사람입니다. 이 사람들은 그날 조회수가 1만 회 넘게 늘어난 영상끼리 나눕니다. 나누는 비율은 (코드 가입 비중 + 조회수 비중) ÷ 2입니다.<br><span class="muted">예: {ex}</span></li>
+<li>둘을 반씩 섞는 이유: 코드만 보면 조회는 많은데 코드를 덜 넣은 영상이 너무 적게 받고, 조회수만 보면 가입으로 덜 이어진 영상이 너무 많이 받습니다. 미국 UGC팀 오가닉 기여 규칙에 초대 코드를 더한 방식입니다.</li>
 </ol>
 <h3 style="margin-top:22px">인정된 날</h3>
 <p>{days}. 두 날 증분에서 코드 가입 188명을 빼면 코드 없이 들어온 증분은 {ta}명입니다.</p>
