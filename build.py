@@ -85,8 +85,8 @@ def render(members):
         note = f'<br><span class="muted">{e(i["cost_note"])}</span>' if i["cost_note"] else ""
         if i["uploaded"]:
             n = c + l
-            when = f'{day(i["upload"])}<br>{clock(i["posted_at"])}<br><span class="idx good">업로드 완료</span>'
-            m = "".join(f'<td class="n">{i[k]:,}</td>' if isinstance(i.get(k), int) else '<td class="n">-</td>' for k in KEYS)
+            when = f'{day(i["upload"])}<br>' + (f'{clock(i["posted_at"])}<br>' if i.get("posted_at") else "") + '<span class="idx good">업로드 완료</span>'
+            m = "".join((f'<td class="n">{i[k]:,}</td>' if not (k == "views" and i.get("views_src") == "화면" and i[k] >= 10000) else f'<td class="n">약 {views_txt(i[k])}</td>') if isinstance(i.get(k), int) else '<td class="n">-</td>' for k in KEYS)
             m += f'<td class="n g"><b>{c}명</b></td><td class="n"><b>{l}명</b></td><td class="n"><b>{n}명</b></td><td class="n"><b>{pct(n, i["views"])}</b></td>'
             m += f'<td class="n g"><b>{won1(i["cost"] / i["views"])}</b></td><td class="n"><b>{won(i["cost"] / n) if n else "-"}</b></td>'
         else:
@@ -252,12 +252,13 @@ def concept_tab(mem):
         for c in cs:
             ms = sorted([i for i in gm if i.get("category") == c], key=lambda i: (-i["cost"], i["name"]))
             if not ms: continue
-            s.append(f'<div class="card cat"><div class="cathead"><h3>{e(c)}</h3><span class="meta">{len(ms)}명 · {man_(ms)}만 원</span></div><table><tr><th>릴스 맨 위 8개</th><th>계정</th><th>금액</th><th>조회 중앙값</th><th>나이대 · 팔로워층</th><th>컨셉 · 진행</th></tr>')
+            s.append(f'<div class="card cat"><div class="cathead"><h3>{e(c)}</h3><span class="meta">{len(ms)}명 · {man_(ms)}만 원</span></div><table><tr><th>릴스 맨 위 8개</th><th>계정</th><th>금액</th><th>조회 중앙값</th><th>나이대 · 팔로워층</th><th>컨셉 · 업로드본</th></tr>')
             for i in ms:
                 h = i.get("handle", ""); link = f"https://www.instagram.com/{h}/reels/"
                 img = f'<img class="g" src="{e(i["thumb"])}" loading="lazy" alt="{e(i["name"])} 릴스 맨 위 8개">' if i.get("thumb") else '<span class="small">화면 찍기 전</span>'
                 post = i.get("post") or i.get("up_post")
-                pv = f'{i["views"]:,}' if i["uploaded"] and isinstance(i.get("views"), int) else i.get("up_views", "")
+                pv = ((f'약 {views_txt(i["views"])}' if i.get("views_src") == "화면" and i["views"] >= 10000 else f'{i["views"]:,}') if i["uploaded"] and isinstance(i.get("views"), int) else i.get("up_views", ""))
+                post = post if i["uploaded"] else None
                 up = (f'<div class="row2"><span class="tag green">업로드 완료</span><a class="up" href="{e(post)}">업로드본 보기</a><span class="small">조회 {e(pv)}</span></div>' if post else "")
                 v, k = i.get("median"), i.get("median_n") or 0
                 md = "측정 전" if v is None else views_txt(v) + ("" if k >= 10 else f'<div class="small">({k}개 기준)</div>')
@@ -266,7 +267,7 @@ def concept_tab(mem):
                          f'<td><a class="name" href="{link}">{e(i["name"])}</a><div class="handle">@{e(h)} · 팔로워 {e(fol)}</div><div class="small" style="margin-top:6px;max-width:220px">{e(i.get("account", ""))}</div></td>'
                          f'<td class="amt num">{i["cost"] // 10000}<span class="small">만</span></td><td class="medv num">{md}</td>'
                          f'<td><div style="font-weight:600">{e(i.get("persona", ""))}</div><div class="small" style="margin-top:2px">{e(i.get("audience", ""))}</div></td>'
-                         f'<td><div class="concept">{e(i.get("concept", ""))}</div><div class="small" style="margin-top:4px;color:var(--t2)">{e(i.get("status", ""))}</div>{up}</td></tr>')
+                         f'<td><div class="concept">{e(i.get("concept", ""))}</div>{up}</td></tr>')
             s.append('</table></div>')
         s.append('</div>')
     return "".join(s)

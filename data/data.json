@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17 10:30",
+  "as_of": "2026-12-17 15:00",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -170,7 +170,7 @@
       "campaign": "전환 캠페인",
       "post": "https://www.instagram.com/reel/DgyvBsYS-Ie/",
       "posted_at": "2026-12-11 12:13",
-      "views": 15575,
+      "views": 17000,
       "likes": 130,
       "comments": 8,
       "round": "2차",
@@ -185,9 +185,9 @@
       "median_n": 10,
       "thumb": "thumbs/ssapsa.jpg",
       "account": "-33kg 러닝 감량",
-      "status": "업로드 완료 12/11",
       "up_post": "https://www.instagram.com/reel/DgyvBsYS-Ie/",
-      "up_views": "1.6만"
+      "up_views": "1.6만",
+      "views_src": "화면"
     },
     {
       "name": "조의영역",
@@ -202,7 +202,7 @@
       "campaign": "전환 캠페인",
       "post": "https://www.instagram.com/reel/Dg4tPqJyU91/",
       "posted_at": "2026-12-13 19:53",
-      "views": 36431,
+      "views": 37000,
       "likes": 181,
       "comments": 1,
       "round": "2차",
@@ -217,9 +217,9 @@
       "median_n": 10,
       "thumb": "thumbs/h_jotv.jpg",
       "account": "15년차 트레이너",
-      "status": "업로드 완료 12/14",
       "up_post": "https://www.instagram.com/reel/Dg4tPqJyU91/",
-      "up_views": "3.7만"
+      "up_views": "3.7만",
+      "views_src": "화면"
     },
     {
       "name": "정서영",
@@ -243,8 +243,7 @@
       "median": 13000,
       "median_n": 10,
       "thumb": "thumbs/jeongmi23funny.jpg",
-      "account": "오봉이와 할머니",
-      "status": "기획안 전, 12월 중"
+      "account": "오봉이와 할머니"
     },
     {
       "name": "지수",
@@ -268,8 +267,7 @@
       "median": 1981,
       "median_n": 9,
       "thumb": "thumbs/jisu.yoga.tes.jpg",
-      "account": "요가·필라테스 강사",
-      "status": "성함·날짜 대기"
+      "account": "요가·필라테스 강사"
     },
     {
       "name": "냐냐효빈",
@@ -293,8 +291,7 @@
       "median": 28000,
       "median_n": 9,
       "thumb": "thumbs/nyanya_hyobin.jpg",
-      "account": "가족·육아 상황극",
-      "status": "기획안 전, 업로드 12/21"
+      "account": "가족·육아 상황극"
     },
     {
       "name": "쌤앤제인",
@@ -318,8 +315,7 @@
       "median": 13000,
       "median_n": 10,
       "thumb": "thumbs/samandjanebubu.jpg",
-      "account": "암 투병 부부 일상",
-      "status": "금액·범위 이의(릴스+쇼츠 30만) 마블 결정 대기"
+      "account": "암 투병 부부 일상"
     },
     {
       "name": "씅새댁",
@@ -343,16 +339,15 @@
       "median": 31500,
       "median_n": 10,
       "thumb": "thumbs/xxeung_home.jpg",
-      "account": "신혼 구축집 살림·리빙",
-      "status": "기획안 전, 날짜 미정"
+      "account": "신혼 구축집 살림·리빙"
     },
     {
       "name": "해야지",
       "code": "HEYAJI",
       "link": "https://ahealth.onelink.me/0mmS/heyaji",
       "user_id": "6b17b0b9778efceaf159b6a0",
-      "upload": "",
-      "uploaded": false,
+      "upload": "2026-12-16",
+      "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 350000,
       "cost_note": "3.3% 떼기 전",
@@ -369,9 +364,11 @@
       "median_n": 10,
       "thumb": "thumbs/heyaji.fit.jpg",
       "account": "40대 유지어터",
-      "status": "초안 받음(이대로 OK 답함)",
       "up_post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
-      "up_views": "1,914"
+      "up_views": "1,914",
+      "post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
+      "views": 1980,
+      "views_src": "화면"
     },
     {
       "name": "아는지",
@@ -395,8 +392,7 @@
       "median": 5527,
       "median_n": 9,
       "thumb": "thumbs/ahneunji.moves.jpg",
-      "account": "필라테스 강사",
-      "status": "1차본 아직(다른 브랜드 파일이 옴)"
+      "account": "필라테스 강사"
     },
     {
       "name": "머니스낵",
@@ -420,8 +416,7 @@
       "median": 6496,
       "median_n": 10,
       "thumb": "thumbs/money_snack_.jpg",
-      "account": "월급 310만 직장인 재테크",
-      "status": "초안 받음, 업로드 12/19"
+      "account": "월급 310만 직장인 재테크"
     },
     {
       "name": "김진선",
@@ -445,8 +440,7 @@
       "median": 104000,
       "median_n": 10,
       "thumb": "thumbs/mouth__dieter.jpg",
-      "account": "당당한 입담 다이어터",
-      "status": "기획안 받음, 업로드 12/23"
+      "account": "당당한 입담 다이어터"
     },
     {
       "name": "이서린",
@@ -470,8 +464,7 @@
       "median": 5623,
       "median_n": 9,
       "thumb": "thumbs/yunavely_mom.jpg",
-      "account": "키 182 엄마 뷰티·라이프",
-      "status": "기획안 확정, 업로드 12/28"
+      "account": "키 182 엄마 뷰티·라이프"
     },
     {
       "name": "둥지",
@@ -495,8 +488,7 @@
       "median": 4494,
       "median_n": 9,
       "thumb": "thumbs/doong.gee.jpg",
-      "account": "대기업 직장인 러너",
-      "status": "콘티 받음, 업로드 12/24"
+      "account": "대기업 직장인 러너"
     },
     {
       "name": "혜니",
@@ -520,8 +512,7 @@
       "median": 35500,
       "median_n": 10,
       "thumb": "thumbs/hyeni_fit.jpg",
-      "account": "산후 20kg 감량 워킹맘",
-      "status": "기획안 받음(이대로), 업로드 12/28"
+      "account": "산후 20kg 감량 워킹맘"
     },
     {
       "name": "오세훈",
@@ -545,8 +536,7 @@
       "median": 14000,
       "median_n": 9,
       "thumb": "thumbs/health_hasehun.jpg",
-      "account": "PT 지도자",
-      "status": "기획안 전, 업로드 12/22"
+      "account": "PT 지도자"
     },
     {
       "name": "다은",
@@ -570,8 +560,7 @@
       "median": 20000,
       "median_n": 9,
       "thumb": "thumbs/cass2000cc.jpg",
-      "account": "러닝·대회 기록",
-      "status": "기획안 전, 12월 3주차"
+      "account": "러닝·대회 기록"
     },
     {
       "name": "윤성",
@@ -595,8 +584,7 @@
       "median": 90000,
       "median_n": 10,
       "thumb": "thumbs/run_military.jpg",
-      "account": "20대 러닝 도전",
-      "status": "기획안 전, 업로드 12/27"
+      "account": "20대 러닝 도전"
     },
     {
       "name": "평다빵",
@@ -620,8 +608,7 @@
       "median": 15500,
       "median_n": 10,
       "thumb": "thumbs/be_yeon_.jpg",
-      "account": "다이어트 정보(소속사)",
-      "status": "기획안 받음, 업로드 12/24"
+      "account": "다이어트 정보(소속사)"
     },
     {
       "name": "오늘건강",
@@ -645,8 +632,7 @@
       "median": 4158,
       "median_n": 10,
       "thumb": "thumbs/realokjoo.jpg",
-      "account": "건강 정보",
-      "status": "초안 받음, 업로드 12/28"
+      "account": "건강 정보"
     },
     {
       "name": "주누맘",
@@ -670,8 +656,7 @@
       "median": 14000,
       "median_n": 7,
       "thumb": "thumbs/junumind.jpg",
-      "account": "육아 부부",
-      "status": "기획안 전면 수정 피드백 보냄, 업로드 12/23"
+      "account": "육아 부부"
     },
     {
       "name": "송현하",
@@ -695,8 +680,7 @@
       "median": 14000,
       "median_n": 9,
       "thumb": "thumbs/shyeonha.jpg",
-      "account": "사춘기 키우는 엄마",
-      "status": "기획안 받음, 업로드 12/28"
+      "account": "사춘기 키우는 엄마"
     },
     {
       "name": "오윤재",
@@ -720,8 +704,7 @@
       "median": 83000,
       "median_n": 9,
       "thumb": "thumbs/ohyoonjae85.jpg",
-      "account": "덤벨 든 아빠",
-      "status": "수정 기획안, 업로드 12/23"
+      "account": "덤벨 든 아빠"
     },
     {
       "name": "대오형",
@@ -745,8 +728,7 @@
       "median": 5052,
       "median_n": 9,
       "thumb": "thumbs/daeo_bro.jpg",
-      "account": "40대 부부 러닝",
-      "status": "기획안 대기, 업로드 12/26"
+      "account": "40대 부부 러닝"
     },
     {
       "name": "크리스틴",
@@ -770,8 +752,7 @@
       "median": 17500,
       "median_n": 10,
       "thumb": "thumbs/christine_ahn_.jpg",
-      "account": "워킹맘 자기관리",
-      "status": "기획안 전, 업로드 1/2까지"
+      "account": "워킹맘 자기관리"
     },
     {
       "name": "정은지",
@@ -795,8 +776,7 @@
       "median": 61000,
       "median_n": 10,
       "thumb": "thumbs/quokka_fintips.jpg",
-      "account": "직장인 1억 모으기",
-      "status": "기획안 전, 업로드 12/30"
+      "account": "직장인 1억 모으기"
     },
     {
       "name": "햇살부부",
@@ -820,8 +800,7 @@
       "median": 38500,
       "median_n": 10,
       "thumb": "thumbs/sunshine_couple_yy.jpg",
-      "account": "사투리 부부",
-      "status": "기획안 받음, 업로드 12/29"
+      "account": "사투리 부부"
     },
     {
       "name": "도로롱",
@@ -845,8 +824,7 @@
       "median": 10443,
       "median_n": 10,
       "thumb": "thumbs/workingmom_dororong_.jpg",
-      "account": "40대 워킹맘(얼굴 없음)",
-      "status": "수정 기획안, 업로드 12/29"
+      "account": "40대 워킹맘(얼굴 없음)"
     },
     {
       "name": "오묘씨",
@@ -870,8 +848,7 @@
       "median": 38000,
       "median_n": 10,
       "thumb": "thumbs/omyo_ssi.jpg",
-      "account": "AI 캐릭터 인스타툰",
-      "status": "일정 답 필요, 범위 테오 검토"
+      "account": "AI 캐릭터 인스타툰"
     },
     {
       "name": "비비",
@@ -895,8 +872,7 @@
       "median": 2601,
       "median_n": 10,
       "thumb": "thumbs/bibi.mood_.jpg",
-      "account": "초딩맘 일상·등산",
-      "status": "기획안 전, 12/24 무렵"
+      "account": "초딩맘 일상·등산"
     },
     {
       "name": "묭언니",
@@ -920,8 +896,7 @@
       "median": 9591,
       "median_n": 9,
       "thumb": "thumbs/myoung.daily.jpg",
-      "account": "40대 애둘맘 절약 쇼핑",
-      "status": "기획안 전, 날짜 미정"
+      "account": "40대 애둘맘 절약 쇼핑"
     },
     {
       "name": "모과장",
@@ -945,8 +920,7 @@
       "median": 13000,
       "median_n": 10,
       "thumb": "thumbs/mogwa_jang.jpg",
-      "account": "금융권 맘 절약",
-      "status": "기획안 전, 업로드 1/1"
+      "account": "금융권 맘 절약"
     },
     {
       "name": "탱탱",
@@ -970,8 +944,7 @@
       "median": 15000,
       "median_n": 10,
       "thumb": "thumbs/tangtang.saving.jpg",
-      "account": "짠테크 저축",
-      "status": "기획안 전, 1월(출산 전후)"
+      "account": "짠테크 저축"
     },
     {
       "name": "지후",
@@ -995,8 +968,7 @@
       "median": 22500,
       "median_n": 10,
       "thumb": "thumbs/the_littlehouse__.jpg",
-      "account": "50대 전원주택",
-      "status": "기획안 전, 1월 중순"
+      "account": "50대 전원주택"
     },
     {
       "name": "김생충",
@@ -1020,8 +992,7 @@
       "median": 42000,
       "median_n": 10,
       "thumb": "thumbs/kimsaengchoong.jpg",
-      "account": "짠테크·N잡",
-      "status": "기획안 전, 업로드 12/30"
+      "account": "짠테크·N잡"
     },
     {
       "name": "등산하는 HYEM",
@@ -1045,8 +1016,7 @@
       "median": 8765,
       "median_n": 10,
       "thumb": "thumbs/hhhyemnni.jpg",
-      "account": "등산 여성",
-      "status": "기획안 전, 날짜 미정"
+      "account": "등산 여성"
     },
     {
       "name": "시연",
@@ -1070,8 +1040,7 @@
       "median": 10425,
       "median_n": 10,
       "thumb": "thumbs/sy._.home.jpg",
-      "account": "워킹맘 살림",
-      "status": "기획안 전, 12월 4주"
+      "account": "워킹맘 살림"
     },
     {
       "name": "육남매",
@@ -1095,8 +1064,7 @@
       "median": 12839,
       "median_n": 10,
       "thumb": "thumbs/6namma.jpg",
-      "account": "시골 부모님 농사",
-      "status": "성함·날짜 대기"
+      "account": "시골 부모님 농사"
     },
     {
       "name": "이아람",
@@ -1120,8 +1088,7 @@
       "median": 40000,
       "median_n": 9,
       "thumb": "thumbs/dangdang_rami.jpg",
-      "account": "요양보호 워킹맘",
-      "status": "성함·날짜 대기"
+      "account": "요양보호 워킹맘"
     },
     {
       "name": "연선",
@@ -1147,8 +1114,7 @@
       "median_n": 10,
       "thumb": "thumbs/ximximxeonxeon.jpg",
       "code_pending": "YEONSN",
-      "account": "-27kg 감량",
-      "status": "기획안 전, 업로드 12/30"
+      "account": "-27kg 감량"
     },
     {
       "name": "백간",
@@ -1173,8 +1139,7 @@
       "median": 61000,
       "median_n": 9,
       "thumb": "thumbs/backbombb.jpg",
-      "account": "간호사 · 운동 · 재테크 · 연기 (인증 계정)",
-      "status": "확정 메일·가이드 보냄(12/17), 계약서 보류"
+      "account": "간호사 · 운동 · 재테크 · 연기 (인증 계정)"
     },
     {
       "name": "무수코드",
@@ -1194,12 +1159,12 @@
       "category": "부부·가족 이야기",
       "concept": "부부 일상 콩트",
       "persona": "부부 계정",
-      "followers": "",
+      "followers": "2.2천",
       "audience": "부부 일상 콩트 시청자",
-      "median": null,
-      "median_n": 0,
+      "median": 18500,
+      "median_n": 10,
       "account": "부부 일상 콩트",
-      "status": "15만(2차 3개월 포함) 수락, 성함·날짜 받는 중"
+      "thumb": "thumbs/moosoo_code.jpg"
     }
   ],
   "signups": [
@@ -3602,6 +3567,12 @@
       "at": "2026-12-17 09:00",
       "os": "아이폰",
       "via": "code"
+    },
+    {
+      "inviter": "6b17b0b9778efceaf159b6a0",
+      "at": "2026-12-17 14:42",
+      "os": "아이폰",
+      "via": "code"
     }
   ],
   "kr_paid": {
@@ -3642,7 +3613,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-17 10:25",
+  "mongo_as_of": "2026-12-17 14:55",
   "mixpanel": {
     "as_of": "2026-12-17 10:30",
     "source": "invite-regist-complete 순 사용자, invite_code 별, 11/15~",
