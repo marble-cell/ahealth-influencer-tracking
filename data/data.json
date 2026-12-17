@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17 15:00",
+  "as_of": "2026-12-17 15:25",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -1095,7 +1095,7 @@
       "code": "",
       "link": "",
       "user_id": "",
-      "upload": "",
+      "upload": "2026-12-30",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 100000,
@@ -3665,7 +3665,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-17 14:55",
+  "mongo_as_of": "2026-12-17 15:25",
   "mixpanel": {
     "as_of": "2026-12-17 10:30",
     "source": "invite-regist-complete 순 사용자, invite_code 별, 11/15~",
