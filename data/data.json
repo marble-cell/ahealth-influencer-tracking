@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17 21:30",
+  "as_of": "2026-12-18 10:40",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -13,7 +13,7 @@
       "cost_note": "VAT 별도",
       "post": "https://www.instagram.com/reel/Df6rhsqSCyJ/",
       "posted_at": "2026-11-19 17:48",
-      "views": 281880,
+      "views": 290000,
       "likes": 895,
       "comments": 25,
       "shares": 112,
@@ -29,7 +29,8 @@
         "signups_link": 1,
         "recorded_at": "2026-11-26 21:27"
       },
-      "round": "1차"
+      "round": "1차",
+      "views_src": "화면"
     },
     {
       "name": "여준영",
@@ -64,12 +65,13 @@
       "campaign": "조회 캠페인",
       "post": "https://www.instagram.com/reel/Df9RtJzB6dW/",
       "posted_at": "2026-11-20 17:56",
-      "views": 553879,
+      "views": 558000,
       "likes": 4604,
       "comments": 98,
       "shares": 11258,
       "saves": 535,
-      "round": "1차"
+      "round": "1차",
+      "views_src": "화면"
     },
     {
       "name": "고도비만 미연이",
@@ -84,12 +86,13 @@
       "campaign": "전환 캠페인",
       "post": "https://www.instagram.com/reel/DgH8icsCKsi/",
       "posted_at": "2026-11-24 21:23",
-      "views": 15986,
+      "views": 16000,
       "likes": 113,
       "comments": 20,
       "shares": 2,
       "saves": 12,
-      "round": "1차"
+      "round": "1차",
+      "views_src": "화면"
     },
     {
       "name": "나도 산다",
@@ -104,9 +107,9 @@
       "campaign": "전환 캠페인",
       "post": "https://www.youtube.com/shorts/0ITbRcL0RF8",
       "posted_at": "2026-11-29 20:30",
-      "views": 80819,
-      "likes": 604,
-      "comments": 151,
+      "views": 82566,
+      "likes": 616,
+      "comments": 153,
       "shares": 0,
       "saves": 0,
       "day7": {
@@ -152,10 +155,11 @@
       "campaign": "전환 캠페인",
       "post": "https://www.instagram.com/reel/Dg7BgfYzbKQ/",
       "posted_at": "2026-12-14 17:31",
-      "views": 12170,
+      "views": 13000,
       "likes": 40,
       "comments": 50,
-      "round": "1차"
+      "round": "1차",
+      "views_src": "화면"
     },
     {
       "name": "신은희",
@@ -367,7 +371,7 @@
       "up_post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
       "up_views": "1,998",
       "post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
-      "views": 1998,
+      "views": 2163,
       "views_src": "화면"
     },
     {
@@ -855,7 +859,7 @@
       "code": "BIBIMD",
       "link": "https://ahealth.onelink.me/0mmS/bibimd",
       "user_id": "6b2209d3c7786e8b85dd25be",
-      "upload": "",
+      "upload": "2026-12-24",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 50000,
@@ -1217,6 +1221,31 @@
       "thumb": "thumbs/choice_o.x.jpg",
       "account": "이초희 · 연상연하부부·육아·대가족·라이프스타일",
       "code_pending": "CHOCHO"
+    },
+    {
+      "name": "봄봄요즘",
+      "code": "BOMBOM",
+      "link": "",
+      "user_id": "",
+      "upload": "2026-12-23",
+      "uploaded": false,
+      "channel": "인스타그램 릴스",
+      "cost": 150000,
+      "cost_note": "부가세 별도",
+      "post": null,
+      "campaign": "전환 캠페인",
+      "round": "2차",
+      "handle": "vomvomyozm",
+      "group": "운동·건강",
+      "category": "운동 강사·건강 정보",
+      "concept": "",
+      "persona": "",
+      "followers": "",
+      "audience": "",
+      "median": null,
+      "median_n": null,
+      "thumb": "",
+      "account": ""
     }
   ],
   "signups": [
@@ -1653,15 +1682,15 @@
       "via": "code"
     },
     {
-      "inviter": "6af5867f963745c0cc1cd240",
-      "at": "2026-11-20 20:28",
-      "os": "아이폰",
-      "via": "code"
-    },
-    {
       "inviter": "6af5867f963745c0cc1cd23e",
       "at": "2026-11-20 20:28",
       "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 20:28",
+      "os": "아이폰",
       "via": "code"
     },
     {
@@ -1779,16 +1808,16 @@
       "via": "code"
     },
     {
-      "inviter": "6af5867f963745c0cc1cd240",
-      "at": "2026-11-20 22:10",
-      "os": "아이폰",
-      "via": "code"
-    },
-    {
       "inviter": "6af5867f963745c0cc1cd23e",
       "at": "2026-11-20 22:10",
       "os": "안드로이드",
       "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-20 22:10",
+      "os": "아이폰",
+      "via": "code"
     },
     {
       "inviter": "6af5867f963745c0cc1cd240",
@@ -2127,13 +2156,13 @@
       "via": "code"
     },
     {
-      "inviter": "6af5867f963745c0cc1cd240",
+      "inviter": "6af5867f963745c0cc1cd23e",
       "at": "2026-11-21 07:44",
       "os": "아이폰",
       "via": "code"
     },
     {
-      "inviter": "6af5867f963745c0cc1cd23e",
+      "inviter": "6af5867f963745c0cc1cd240",
       "at": "2026-11-21 07:44",
       "os": "아이폰",
       "via": "code"
@@ -2223,16 +2252,16 @@
       "via": "code"
     },
     {
-      "inviter": "6af5867f963745c0cc1cd240",
-      "at": "2026-11-21 10:44",
-      "os": "아이폰",
-      "via": "code"
-    },
-    {
       "inviter": "6af5867f963745c0cc1cd23e",
       "at": "2026-11-21 10:44",
       "os": "안드로이드",
       "via": "link"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd240",
+      "at": "2026-11-21 10:44",
+      "os": "아이폰",
+      "via": "code"
     },
     {
       "inviter": "6af5867f963745c0cc1cd240",
@@ -2367,13 +2396,13 @@
       "via": "code"
     },
     {
-      "inviter": "6af5867f963745c0cc1cd240",
+      "inviter": "6af5867f963745c0cc1cd23e",
       "at": "2026-11-21 14:09",
       "os": "아이폰",
       "via": "code"
     },
     {
-      "inviter": "6af5867f963745c0cc1cd23e",
+      "inviter": "6af5867f963745c0cc1cd240",
       "at": "2026-11-21 14:09",
       "os": "아이폰",
       "via": "code"
@@ -3631,6 +3660,12 @@
       "at": "2026-12-17 20:43",
       "os": "아이폰",
       "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-18 00:48",
+      "os": "안드로이드",
+      "via": "code"
     }
   ],
   "kr_paid": {
@@ -3671,7 +3706,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-17 21:25",
+  "mongo_as_of": "2026-12-18 10:40",
   "mixpanel": {
     "as_of": "2026-12-17 10:30",
     "source": "invite-regist-complete 순 사용자, invite_code 별, 11/15~",
