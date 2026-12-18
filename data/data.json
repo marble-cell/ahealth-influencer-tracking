@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18 15:24",
+  "as_of": "2026-12-18 22:42",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -13,7 +13,7 @@
       "cost_note": "VAT 별도",
       "post": "https://www.instagram.com/reel/Df6rhsqSCyJ/",
       "posted_at": "2026-11-19 17:48",
-      "views": 290000,
+      "views": 292000,
       "likes": 895,
       "comments": 25,
       "shares": 112,
@@ -65,7 +65,7 @@
       "campaign": "조회 캠페인",
       "post": "https://www.instagram.com/reel/Df9RtJzB6dW/",
       "posted_at": "2026-11-20 17:56",
-      "views": 558000,
+      "views": 559000,
       "likes": 4604,
       "comments": 98,
       "shares": 11258,
@@ -174,7 +174,7 @@
       "campaign": "전환 캠페인",
       "post": "https://www.instagram.com/reel/DgyvBsYS-Ie/",
       "posted_at": "2026-12-11 12:13",
-      "views": 17000,
+      "views": 22000,
       "likes": 130,
       "comments": 8,
       "round": "2차",
@@ -198,7 +198,7 @@
       "code": "JOUIYE",
       "link": "https://ahealth.onelink.me/0mmS/jouiye",
       "user_id": "6b17b0b9778efceaf159b69e",
-      "upload": "2026-12-13",
+      "upload": "2026-12-14",
       "uploaded": true,
       "channel": "인스타그램 릴스",
       "cost": 300000,
@@ -206,7 +206,7 @@
       "campaign": "전환 캠페인",
       "post": "https://www.instagram.com/reel/Dg4tPqJyU91/",
       "posted_at": "2026-12-13 19:53",
-      "views": 37000,
+      "views": 38000,
       "likes": 181,
       "comments": 1,
       "round": "2차",
@@ -371,7 +371,7 @@
       "up_post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
       "up_views": "1,998",
       "post": "https://www.instagram.com/reel/DhAF0Eyxh8e/",
-      "views": 2163,
+      "views": 2231,
       "views_src": "화면"
     },
     {
@@ -787,7 +787,7 @@
       "code": "HAESOL",
       "link": "https://ahealth.onelink.me/0mmS/haesol",
       "user_id": "",
-      "upload": "2026-12-18",
+      "upload": "2026-12-29",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 150000,
@@ -835,7 +835,7 @@
       "code": "OMYOSI",
       "link": "https://ahealth.onelink.me/0mmS/omyosi",
       "user_id": "6b2209d5c7786e8b85dd25cc",
-      "upload": "",
+      "upload": "2026-12-29",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 400000,
@@ -3666,6 +3666,36 @@
       "at": "2026-12-18 00:48",
       "os": "안드로이드",
       "via": "code"
+    },
+    {
+      "inviter": "6af5867f963745c0cc1cd23e",
+      "at": "2026-12-18 17:44",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-18 17:00",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-18 17:40",
+      "os": "안드로이드",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-18 17:49",
+      "os": "아이폰",
+      "via": "code"
+    },
+    {
+      "inviter": "6b17b0ba778efceaf159b6a4",
+      "at": "2026-12-18 19:26",
+      "os": "아이폰",
+      "via": "code"
     }
   ],
   "kr_paid": {
@@ -3706,7 +3736,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-18 10:40",
+  "mongo_as_of": "2026-12-18 22:05",
   "mixpanel": {
     "as_of": "2026-12-17 10:30",
     "source": "invite-regist-complete 순 사용자, invite_code 별, 11/15~",
