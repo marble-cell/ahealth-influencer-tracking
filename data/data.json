@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19 10:32",
+  "as_of": "2026-12-19 15:33",
   "influencers": [
     {
       "name": "고잉메리미",
@@ -241,7 +241,7 @@
       "code": "SEOYNG",
       "link": "https://ahealth.onelink.me/0mmS/seoyng",
       "user_id": "6b2209d3c7786e8b85dd25c0",
-      "upload": "",
+      "upload": "2026-12-24",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 100000,
@@ -265,7 +265,7 @@
       "code": "JISUYG",
       "link": "https://ahealth.onelink.me/0mmS/jisuyg",
       "user_id": "6b2209d3c7786e8b85dd25c2",
-      "upload": "",
+      "upload": "2026-12-25",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 50000,
@@ -870,7 +870,7 @@
       "code": "BIBIMD",
       "link": "https://ahealth.onelink.me/0mmS/bibimd",
       "user_id": "6b2209d3c7786e8b85dd25be",
-      "upload": "2026-12-24",
+      "upload": "2026-12-22",
       "uploaded": false,
       "channel": "인스타그램 릴스",
       "cost": 50000,
@@ -3713,6 +3713,12 @@
       "at": "2026-12-18 20:52",
       "os": "안드로이드",
       "via": "code"
+    },
+    {
+      "inviter": "6b17b0bb778efceaf159b6a8",
+      "at": "2026-12-19 15:11",
+      "os": "아이폰",
+      "via": "code"
     }
   ],
   "kr_paid": {
@@ -3753,7 +3759,7 @@
       ]
     ]
   },
-  "mongo_as_of": "2026-12-19 10:26",
+  "mongo_as_of": "2026-12-19 15:27",
   "mixpanel": {
     "as_of": "2026-12-17 10:30",
     "source": "invite-regist-complete 순 사용자, invite_code 별, 11/15~",
